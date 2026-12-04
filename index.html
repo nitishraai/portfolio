@@ -34,7 +34,7 @@
           },
           colors: {
             canvas: '#000000',
-            surface: '#0a0a0a',
+            surface: '#0A0A0A',
             surfaceHover: '#111111',
             borderline: '#222222',
             borderActive: '#444444',
@@ -49,6 +49,7 @@
     /* Strict Minimalist Enterprise Base */
     *, *::before, *::after {
       box-sizing: border-box;
+      border-radius: 0px !important;
     }
 
     html, body {
@@ -142,7 +143,7 @@
       scrollbar-width: none;
     }
 
-    /* FIX 2A: Zero-Overlap Vertical Timeline Nodes */
+    /* Zero-Overlap Vertical Timeline Nodes */
     .timeline-stack {
       display: flex;
       flex-direction: column;
@@ -174,7 +175,7 @@
       background-color: #ffffff;
     }
 
-    /* FIX 2B: Zero-Overlap Executive Square Bullet Lists */
+    /* Zero-Overlap Executive Square Bullet Lists */
     .exec-bullets {
       list-style: none;
       padding: 0;
@@ -204,7 +205,7 @@
     .telemetry-track {
       width: 100%;
       height: 4px;
-      background-color: #161616;
+      background-color: #111111;
       border: 1px solid #222222;
       overflow: hidden;
     }
@@ -225,49 +226,6 @@
         transition: none !important;
       }
     }
-
-    /* Clean Print Stylesheet for PDF CV Export */
-    @media print {
-      @page {
-        margin: 14mm;
-      }
-      html, body {
-        background: #ffffff !important;
-        color: #111111 !important;
-      }
-      .no-print {
-        display: none !important;
-      }
-      .app-shell {
-        min-height: auto !important;
-        display: block !important;
-      }
-      .stage-main {
-        padding-bottom: 0 !important;
-      }
-      .stage-view {
-        display: none !important;
-      }
-      #view-3 {
-        display: block !important;
-        opacity: 1 !important;
-        transform: none !important;
-      }
-      #view-3 * {
-        color: #111111 !important;
-        background: transparent !important;
-        border-color: #cccccc !important;
-      }
-      .telemetry-fill,
-      .timeline-node {
-        background-color: #111111 !important;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-      .print-only-header {
-        display: block !important;
-      }
-    }
   </style>
 </head>
 <body class="bg-canvas text-zinc-300 selection:bg-zinc-800 selection:text-white">
@@ -275,9 +233,9 @@
   <div class="app-shell mx-auto w-full max-w-6xl px-4 sm:px-8 lg:px-12">
 
     <!-- =================================================================== -->
-    <!-- FIX 1: RESPONSIVE HEADER (2-ROW ON MOBILE <768px, 1-ROW ON >=768px)  -->
+    <!-- RESPONSIVE HEADER (2-ROW ON MOBILE <768px, 1-ROW ON >=768px)          -->
     <!-- =================================================================== -->
-    <header class="no-print border-b border-borderline py-4 md:py-5">
+    <header class="border-b border-borderline py-4 md:py-5">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between">
 
         <!-- ROW 1 (Mobile) / LEFT GROUP (Desktop): Monogram + Always-Visible Name + Mobile Auto Toggle -->
@@ -322,7 +280,7 @@
           </button>
         </div>
 
-        <!-- ROW 2 (Mobile) / RIGHT GROUP (Desktop): 4 Direct Contact Icons + Logo PNG + Desktop Auto Toggle -->
+        <!-- ROW 2 (Mobile) / RIGHT GROUP (Desktop): 4 Direct Contact Icons + Download CV + Desktop Auto Toggle -->
         <div class="mt-[0.625rem] flex items-center justify-between border-t border-[#1a1a1a] pt-[0.625rem] md:mt-0 md:justify-end md:border-t-0 md:pt-0">
           <!-- 4 Crisp 1px-Bordered SVG Contact Action Buttons -->
           <div class="flex items-center gap-2">
@@ -332,7 +290,7 @@
               title="Call: +91 7019 954 764"
               class="flex h-9 w-9 items-center justify-center border border-borderline bg-surface text-zinc-400 transition-colors hover:border-borderActive hover:text-white"
             >
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
               </svg>
             </a>
@@ -343,8 +301,8 @@
               title="Email: nitishraai@live.com"
               class="flex h-9 w-9 items-center justify-center border border-borderline bg-surface text-zinc-400 transition-colors hover:border-borderActive hover:text-white"
             >
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="20" height="16" rx="1" />
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square">
+                <rect x="2" y="4" width="20" height="16" />
                 <polyline points="22,6 12,13 2,6" />
               </svg>
             </a>
@@ -357,7 +315,7 @@
               title="LinkedIn: linkedin.com/in/nitishraai"
               class="flex h-9 w-9 items-center justify-center border border-borderline bg-surface text-zinc-400 transition-colors hover:border-borderActive hover:text-white"
             >
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square">
                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
                 <rect x="2" y="9" width="4" height="12" />
                 <circle cx="4" cy="4" r="2" />
@@ -372,27 +330,27 @@
               title="WhatsApp: +91 7019 954 764"
               class="flex h-9 w-9 items-center justify-center border border-borderline bg-surface text-zinc-400 transition-colors hover:border-borderActive hover:text-white"
             >
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square">
                 <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
               </svg>
             </a>
           </div>
 
-          <!-- Logo PNG Export + Desktop Auto Toggle -->
+          <!-- Direct Download CV Button + Desktop Auto Toggle -->
           <div class="flex items-center gap-2 md:ml-3 md:border-l md:border-borderline md:pl-3">
-            <button
-              type="button"
-              onclick="downloadBrandLogoPng()"
-              title="Download 2400x720 Retina Brand Logo PNG"
-              class="inline-flex h-9 items-center gap-1.5 border border-borderline bg-surface px-3 font-mono text-[10.5px] uppercase tracking-wider text-muted transition-colors hover:border-borderActive hover:text-white"
+            <a
+              href="./Nitish_Rai_CV.pdf"
+              download="Nitish_Rai_CV.pdf"
+              title="Download Nitish Rai CV (PDF)"
+              class="inline-flex h-9 items-center gap-1.5 border border-borderline bg-surface px-3 font-mono text-[10.5px] font-medium uppercase tracking-wider text-zinc-200 transition-colors hover:border-white hover:bg-surfaceHover hover:text-white"
             >
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square">
+                <path d="M21 15v4H3v-4" />
                 <polyline points="7 10 12 15 17 10" />
                 <line x1="12" y1="15" x2="12" y2="3" />
               </svg>
-              Logo PNG
-            </button>
+              Download CV
+            </a>
 
             <button
               type="button"
@@ -411,13 +369,13 @@
     <!-- =================================================================== -->
     <!-- HORIZONTAL 4-TAB NAVIGATION BAR WITH 11s SCALEX PROGRESS BAR        -->
     <!-- =================================================================== -->
-    <nav id="tab-scroller" aria-label="Portfolio Views" class="no-print flex overflow-x-auto no-scrollbar border-b border-borderline">
+    <nav id="tab-scroller" aria-label="Portfolio Views" class="flex overflow-x-auto no-scrollbar border-b border-borderline">
       <button
         type="button"
         onclick="setView(0)"
         data-index="0"
         data-active="true"
-        class="nav-tab relative shrink-0 px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
+        class="nav-tab relative shrink-0 border-b border-transparent px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:border-white data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
       >
         01. OVERVIEW
         <span class="tab-progress-track"><span class="tab-progress-fill"></span></span>
@@ -428,7 +386,7 @@
         onclick="setView(1)"
         data-index="1"
         data-active="false"
-        class="nav-tab relative shrink-0 px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
+        class="nav-tab relative shrink-0 border-b border-transparent px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:border-white data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
       >
         02. SOLUTIONS &amp; GTM
         <span class="tab-progress-track"><span class="tab-progress-fill"></span></span>
@@ -439,9 +397,9 @@
         onclick="setView(2)"
         data-index="2"
         data-active="false"
-        class="nav-tab relative shrink-0 px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
+        class="nav-tab relative shrink-0 border-b border-transparent px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:border-white data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
       >
-        03. CHANNEL &amp; GTM PLAYBOOK
+        03. CHANNEL PLAYBOOK
         <span class="tab-progress-track"><span class="tab-progress-fill"></span></span>
       </button>
 
@@ -450,9 +408,9 @@
         onclick="setView(3)"
         data-index="3"
         data-active="false"
-        class="nav-tab relative shrink-0 px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
+        class="nav-tab relative shrink-0 border-b border-transparent px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:border-white data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
       >
-        04. CAREER &amp; CV
+        04. CAREER TELEMETRY
         <span class="tab-progress-track"><span class="tab-progress-fill"></span></span>
       </button>
     </nav>
@@ -516,7 +474,7 @@
           </div>
         </div>
 
-        <!-- Commercial Thesis Block -->
+        <!-- Commercial Thesis Card -->
         <div class="mt-6 border border-borderline bg-surface p-6 sm:p-8">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-borderline pb-4">
             <span class="font-mono text-[11px] font-semibold uppercase tracking-widest text-white">Commercial Thesis</span>
@@ -534,7 +492,7 @@
         <div class="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3">
           <div class="border border-borderline bg-surface p-6 transition-colors hover:border-borderActive">
             <div class="font-mono text-[10px] uppercase tracking-widest text-muted">Core Impact 01</div>
-            <h3 class="mt-2 text-base font-bold text-white">Ecosystem Alliances</h3>
+            <h3 class="mt-2 text-base font-bold text-white">Ecosystem Alliances &amp; Channel Scale</h3>
             <p class="mt-3 text-sm leading-relaxed text-zinc-400">
               Recruiting, enabling, and governing System Integrators (SIs), Value-Added Resellers (VARs), cloud alliances, and CX/BPM consultancies—converting passive partner agreements into joint GTM bundles and quota-bearing co-sell pipelines.
             </p>
@@ -542,15 +500,15 @@
 
           <div class="border border-borderline bg-surface p-6 transition-colors hover:border-borderActive">
             <div class="font-mono text-[10px] uppercase tracking-widest text-muted">Core Impact 02</div>
-            <h3 class="mt-2 text-base font-bold text-white">Go-To-Market &amp; Market Entry</h3>
+            <h3 class="mt-2 text-base font-bold text-white">Pre-Sales &amp; Technical Value Engineering</h3>
             <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-              Architecting repeatable 0→1 market-entry motions across India GCCs, BFSI, FinTech, and enterprise SaaS/cloud segments—from TAM/ICP segmentation and diagnostic audit wedges to competitive battlecards and tiered ARR pricing.
+              Architecting repeatable market-entry motions across India GCCs, BFSI, FinTech, and enterprise SaaS/cloud segments—from TAM/ICP segmentation and diagnostic audit wedges to competitive battlecards and CFO-ready ROI models.
             </p>
           </div>
 
           <div class="border border-borderline bg-surface p-6 transition-colors hover:border-borderActive">
             <div class="font-mono text-[10px] uppercase tracking-widest text-muted">Core Impact 03</div>
-            <h3 class="mt-2 text-base font-bold text-white">Pipeline Acceleration</h3>
+            <h3 class="mt-2 text-base font-bold text-white">Enterprise Pipeline Acceleration</h3>
             <p class="mt-3 text-sm leading-relaxed text-zinc-400">
               Driving multi-threaded CXO engagement, MEDDPICC pipeline qualification, POC success criteria, and pre-emptive InfoSec/DPDP compliance readiness to compress 60–90 day enterprise sales cycles and prevent late-stage forecast slip.
             </p>
@@ -576,23 +534,23 @@
 
             <div class="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-3">
               <div class="border border-borderline bg-canvas p-4">
-                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">01 / MARKET PROBLEM</div>
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">01 / Market Problem</div>
                 <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
                   Enterprise employees routinely paste proprietary source code, financial models, and customer PII into unmanaged public LLMs—exposing CISOs and Boards to IP leakage and statutory penalties up to <strong class="font-semibold text-white">₹250 Cr under India's DPDP Act 2023</strong>.
                 </p>
               </div>
 
               <div class="border border-borderline bg-canvas p-4">
-                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">02 / COMMERCIAL WEDGE</div>
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">02 / Commercial Wedge</div>
                 <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
                   Replaced cold software demos with a <strong class="font-semibold text-white">14-Day Non-Intrusive Threat &amp; DPDP Audit</strong>. Quantifying live employee AI prompt leakage inside the buyer's tenant creates immediate CISO/DPO urgency and unlocks off-cycle security budgets.
                 </p>
               </div>
 
               <div class="border border-borderline bg-canvas p-4">
-                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">03 / UNIT ECONOMICS &amp; LAND-EXPAND</div>
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">03 / Outcome &amp; Unit Economics</div>
                 <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
-                  Engineered a <strong class="font-semibold text-white">$60,000 ARR</strong> initial enterprise wedge ($5/user/month across 1,000 seats) with 48-hour browser/CASB deployment—enabling rapid expansion across business units within a 60–90 day sales cycle.
+                  Engineered a <strong class="font-semibold text-white">$60K ARR</strong> initial enterprise wedge ($5/user/month across 1,000 seats) with 48-hour browser/CASB deployment—enabling rapid expansion across business units within a 60–90 day sales cycle.
                 </p>
               </div>
             </div>
@@ -608,7 +566,7 @@
               </div>
               <div>
                 <div class="font-mono text-[10px] uppercase text-muted">Initial Wedge ARR</div>
-                <div class="mt-1 text-xs font-semibold text-white sm:text-sm">$60,000 ARR (1K Seats)</div>
+                <div class="mt-1 text-xs font-semibold text-white sm:text-sm">$60K ARR (1,000 Seats)</div>
               </div>
               <div>
                 <div class="font-mono text-[10px] uppercase text-muted">Target Verticals</div>
@@ -617,35 +575,35 @@
             </div>
           </article>
 
-          <!-- Case 02: Partner Co-Sell & Cloud/CX GTM Architecture -->
+          <!-- Case 02: Cloud, CX & Enterprise SaaS GTM Architecture -->
           <article class="border border-borderline bg-surface p-6 sm:p-8">
             <div class="flex flex-wrap items-center justify-between gap-3 border-b border-borderline pb-4">
               <div class="flex items-center gap-3">
                 <span class="border border-borderActive px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-white">Case 02</span>
-                <h3 class="text-base font-bold text-white sm:text-lg">Partner Co-Sell &amp; Cloud/CX GTM Architecture</h3>
+                <h3 class="text-base font-bold text-white sm:text-lg">Cloud, CX &amp; Enterprise SaaS GTM Architecture</h3>
               </div>
               <span class="font-mono text-[11px] text-muted">SIs / VARs / Cloud &amp; CX Transformation</span>
             </div>
 
             <div class="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-3">
               <div class="border border-borderline bg-canvas p-4">
-                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">01 / MARKET PROBLEM</div>
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">01 / Market Problem</div>
                 <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
                   Direct enterprise outbound faces steep CAC and 6–9 month vendor empanelment queues, while traditional reseller MoUs stall because partners lack packaged vertical propositions, margin clarity, and pre-sales field support.
                 </p>
               </div>
 
               <div class="border border-borderline bg-canvas p-4">
-                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">02 / COMMERCIAL WEDGE</div>
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">02 / Commercial Wedge</div>
                 <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
-                  Packaged SaaS, AI governance, and cloud/CX modernization into <strong class="font-semibold text-white">Partner-Ready Solution Bundles</strong>—giving SIs and VARs high-margin advisory, deployment, and managed services attach inside existing enterprise accounts.
+                  Launched <strong class="font-semibold text-white">Co-Sell Solution Bundles &amp; Joint ROI Calculators</strong>—giving SIs and VARs high-margin advisory, cloud deployment, and CX managed services attach inside existing enterprise accounts.
                 </p>
               </div>
 
               <div class="border border-borderline bg-canvas p-4">
-                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">03 / UNIT ECONOMICS &amp; LAND-EXPAND</div>
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">03 / Outcome &amp; Unit Economics</div>
                 <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
-                  Established structured account mapping, CRM deal registration, and co-branded RFP templates—converting single-project pilots into multi-quarter recurring retainers across <strong class="font-semibold text-white">18+ repeat B2B accounts</strong>.
+                  Established structured account mapping, CRM deal registration, and co-branded RFP templates—converting single-project pilots into multi-quarter recurring retainers across <strong class="font-semibold text-white">18+ accounts in BFSI, FinTech, and India GCCs</strong>.
                 </p>
               </div>
             </div>
@@ -655,35 +613,35 @@
       </section>
 
       <!-- ================================================================= -->
-      <!-- VIEW 3: 03. CHANNEL & GTM PLAYBOOK                                -->
+      <!-- VIEW 3: 03. CHANNEL PLAYBOOK                                      -->
       <!-- ================================================================= -->
-      <section id="view-2" class="stage-view" aria-label="03. Channel and GTM Playbook">
+      <section id="view-2" class="stage-view" aria-label="03. Channel Playbook">
         <div class="border border-borderline bg-surface p-6 sm:p-8">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-borderline pb-4">
-            <span class="font-mono text-[11px] font-semibold uppercase tracking-widest text-white">Active Operating Methodology</span>
-            <span class="font-mono text-[10px] uppercase tracking-wider text-muted">SIs &bull; VARs &bull; Cloud &bull; CX Ecosystems</span>
+            <span class="font-mono text-[11px] font-semibold uppercase tracking-widest text-white">Active GTM &amp; Channel Operating Playbook</span>
+            <span class="font-mono text-[10px] uppercase tracking-wider text-muted">SIs &bull; VARs &bull; Cloud Hyperscalers &bull; CX Ecosystems</span>
           </div>
           <p class="mt-4 text-sm leading-relaxed text-zinc-400">
-            Channel ecosystems fail when managed as passive logo sign-ups. This operating framework aligns partner tiering, 30-60-90 day activation, and MEDDPICC deal governance so direct enterprise sales and external channel partners execute as a single predictable revenue engine.
+            Channel ecosystems fail when managed as passive logo sign-ups. This four-pillar operating framework aligns partner tiering, 30-60-90 day activation, MEDDPICC deal mechanics, and margin governance so direct enterprise sales and external partners execute as a single predictable revenue engine.
           </p>
         </div>
 
-        <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-3">
-          <!-- Pillar 1: Partner Tiering Architecture -->
+        <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <!-- Pillar 01: Partner Tiering & Ecosystem Architecture -->
           <div class="border border-borderline bg-surface p-6">
             <div class="flex items-center justify-between border-b border-borderline pb-3">
-              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">01 / Partner Tiering Architecture</span>
+              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">01 / Partner Tiering &amp; Ecosystem Architecture</span>
               <span class="font-mono text-[10px] text-muted">Ecosystem</span>
             </div>
             <p class="mt-3 text-xs leading-relaxed text-zinc-400">
-              Structuring partner incentives by delivery depth and executive account reach to protect margins and prevent channel conflict:
+              Segmenting channel partners by technical delivery depth and CXO account reach across SIs, VARs, and cloud hyperscalers:
             </p>
             <ul class="exec-bullets mt-4 text-sm text-zinc-400">
               <li>
                 <strong class="font-semibold text-white">Referral &amp; Advisory Partners:</strong> Boutique consultancies, vCISOs, and CX advisors introducing warm CXO opportunities with transparent finder fees.
               </li>
               <li>
-                <strong class="font-semibold text-white">Co-Sell &amp; Cloud Alliance Partners:</strong> Cloud resellers and tech alliances executing joint account mapping, co-marketing, and marketplace co-sell motions.
+                <strong class="font-semibold text-white">Cloud Hyperscalers &amp; Co-Sell Alliances:</strong> Cloud marketplaces and technology alliances executing joint account mapping, co-marketing, and co-sell motions.
               </li>
               <li>
                 <strong class="font-semibold text-white">Implementation SIs &amp; VARs:</strong> Certified regional SIs and VARs scoping, deploying, and managing enterprise renewals with recurring services attach.
@@ -691,14 +649,14 @@
             </ul>
           </div>
 
-          <!-- Pillar 2: 30-60-90 Day Partner Activation Engine -->
+          <!-- Pillar 02: 30-60-90 Day Partner Activation Cadence -->
           <div class="border border-borderline bg-surface p-6">
             <div class="flex items-center justify-between border-b border-borderline pb-3">
-              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">02 / 30-60-90 Activation Engine</span>
+              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">02 / 30-60-90 Day Partner Activation Cadence</span>
               <span class="font-mono text-[10px] text-muted">Velocity</span>
             </div>
             <p class="mt-3 text-xs leading-relaxed text-zinc-400">
-              Moving newly onboarded SIs and VARs from signed agreement to first qualified enterprise opportunity within 90 days:
+              Moving newly signed SIs and VARs from onboarding to first qualified enterprise opportunity within 90 days:
             </p>
             <ul class="exec-bullets mt-4 text-sm text-zinc-400">
               <li>
@@ -713,24 +671,46 @@
             </ul>
           </div>
 
-          <!-- Pillar 3: MEDDPICC Enterprise Deal Discipline -->
+          <!-- Pillar 03: Enterprise Deal Mechanics (MEDDPICC & Wedge Entry) -->
           <div class="border border-borderline bg-surface p-6">
             <div class="flex items-center justify-between border-b border-borderline pb-3">
-              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">03 / MEDDPICC Deal Discipline</span>
+              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">03 / Enterprise Deal Mechanics (MEDDPICC &amp; Wedge Entry)</span>
               <span class="font-mono text-[10px] text-muted">Execution</span>
             </div>
             <p class="mt-3 text-xs leading-relaxed text-zinc-400">
-              Rigorous enterprise pipeline qualification built to eliminate late-stage deal slip and clear InfoSec and procurement gates:
+              Rigorous pipeline qualification built to eliminate late-stage deal slip and clear InfoSec and procurement gates:
             </p>
             <ul class="exec-bullets mt-4 text-sm text-zinc-400">
               <li>
-                <strong class="font-semibold text-white">Stage-Gate Qualification:</strong> Mandatory verification of quantifiable Metrics, Economic Buyer access, Decision Criteria, and Paper Process prior to commit.
+                <strong class="font-semibold text-white">Wedge-First Entry Motion:</strong> Lead with low-friction 14-day diagnostic audits before pitching multi-year platform commitments.
               </li>
               <li>
-                <strong class="font-semibold text-white">Multi-Threaded Buyer Alignment:</strong> Parallel engagement across Technical Champions, CISO/InfoSec evaluators, and CFO/Procurement budget owners.
+                <strong class="font-semibold text-white">MEDDPICC Stage-Gate Discipline:</strong> Mandatory verification of quantifiable Metrics, Economic Buyer access, Decision Criteria, and Paper Process prior to commit.
               </li>
               <li>
                 <strong class="font-semibold text-white">Pre-Emptive InfoSec &amp; MAPs:</strong> Standardized DPDP/GDPR data-flow architecture sheets and Mutual Action Plans (MAPs) that compress legal redlines.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pillar 04: Channel Conflict & Margin Governance -->
+          <div class="border border-borderline bg-surface p-6">
+            <div class="flex items-center justify-between border-b border-borderline pb-3">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">04 / Channel Conflict &amp; Margin Governance</span>
+              <span class="font-mono text-[10px] text-muted">Governance</span>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-zinc-400">
+              Transparent rules of engagement that protect partner profitability and eliminate direct-vs-channel friction:
+            </p>
+            <ul class="exec-bullets mt-4 text-sm text-zinc-400">
+              <li>
+                <strong class="font-semibold text-white">Time-Stamped Deal Registration:</strong> 90-day protected incumbency window with locked margin uplifts for partner-sourced opportunities.
+              </li>
+              <li>
+                <strong class="font-semibold text-white">Direct-to-Channel Comp Neutrality:</strong> Direct AEs receive full quota credit on partner-assisted deals, driving active field collaboration.
+              </li>
+              <li>
+                <strong class="font-semibold text-white">Clear Services Boundary:</strong> 100% of implementation, integration, and managed CX services retained by certified SI/VAR partners.
               </li>
             </ul>
           </div>
@@ -738,18 +718,10 @@
       </section>
 
       <!-- ================================================================= -->
-      <!-- VIEW 4: 04. CAREER & CV                                           -->
+      <!-- VIEW 4: 04. CAREER TELEMETRY                                      -->
       <!-- ================================================================= -->
-      <section id="view-3" class="stage-view" aria-label="04. Career and CV">
+      <section id="view-3" class="stage-view" aria-label="04. Career Telemetry">
         <div class="border border-borderline bg-surface p-6 sm:p-8">
-
-          <!-- Print-Only Executive CV Header -->
-          <div class="print-only-header hidden border-b border-borderline pb-4 mb-6">
-            <div class="text-2xl font-bold text-white">NITISH RAI</div>
-            <div class="mt-1 font-mono text-xs text-zinc-400">
-              Director — Growth, GTM &amp; Strategic Partnerships | +91 7019 954 764 | nitishraai@live.com | linkedin.com/in/nitishraai | nitishrai.pages.dev
-            </div>
-          </div>
 
           <!-- Top Action Bar -->
           <div class="flex flex-col justify-between gap-4 border-b border-borderline pb-6 sm:flex-row sm:items-center">
@@ -759,18 +731,18 @@
                 Commercial capability allocation, enterprise deal mechanics, and verified track record.
               </p>
             </div>
-            <button
-              type="button"
-              onclick="window.print()"
-              class="no-print inline-flex shrink-0 items-center justify-center gap-2 border border-white bg-white px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-zinc-200"
+            <a
+              href="./Nitish_Rai_CV.pdf"
+              download="Nitish_Rai_CV.pdf"
+              class="inline-flex shrink-0 items-center justify-center gap-2 border border-white bg-white px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-zinc-200"
             >
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
-                <polyline points="6 9 6 2 18 2 18 9" />
-                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
-                <rect x="6" y="14" width="12" height="8" />
+                <path d="M21 15v4H3v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
               </svg>
-              Print / Save PDF CV
-            </button>
+              Download CV (PDF)
+            </a>
           </div>
 
           <!-- Telemetry Grid: Capability Bars + Enterprise Deal Mechanics & Target ICP -->
@@ -859,39 +831,39 @@
                 <ul class="exec-bullets mt-3 text-xs text-zinc-400 sm:text-sm">
                   <li>Architected end-to-end GTM strategy, ICP segmentation, and commercial positioning across B2B SaaS, Enterprise AI governance (AI-GUARD OS), and cloud/CX transformation offerings.</li>
                   <li>Built and managed strategic partnerships across System Integrators (SIs), cloud providers, and advisory ecosystems—structuring joint GTM bundles, co-sell motions, and partner enablement battlecards.</li>
-                  <li>Designed the 14-Day Threat &amp; DPDP Compliance Audit wedge, translating statutory compliance exposure (₹250 Cr DPDP risk) into $60,000+ ARR enterprise pipeline opportunities.</li>
+                  <li>Designed the 14-Day Threat &amp; DPDP Compliance Audit wedge, translating statutory compliance exposure (₹250 Cr DPDP risk) into $60K+ ARR enterprise pipeline opportunities.</li>
                 </ul>
               </div>
 
-              <!-- Node 2: Macroeconomic Research, Public Policy Study & Pre-Venture GTM Incubation -->
+              <!-- Node 2: Independent GTM & Enterprise Advisory / Pre-Venture -->
               <div class="timeline-item">
                 <span class="timeline-node"></span>
                 <div class="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 class="text-sm font-bold leading-snug text-white sm:text-base">Macroeconomic Research, Public Policy Study &amp; Pre-Venture GTM Incubation</h4>
-                  <span class="font-mono text-[11px] text-muted">Nov 2018 – Jun 2023</span>
+                  <h4 class="text-sm font-bold leading-snug text-white sm:text-base">Independent GTM &amp; Enterprise Advisory / Pre-Venture</h4>
+                  <span class="font-mono text-[11px] text-muted">2021 – Jun 2023</span>
                 </div>
                 <div class="mt-0.5 font-mono text-xs text-muted">Independent Research &amp; Venture Thesis Validation</div>
                 <ul class="exec-bullets mt-3 text-xs text-zinc-400 sm:text-sm">
-                  <li>Dedicated full-time period to structured macroeconomic analysis, regulatory governance study, and quantitative commercial research.</li>
-                  <li>Conducted B2B workflow benchmarking and enterprise buyer discovery to validate SaaS/AI commercialization models prior to Hopnock's launch.</li>
+                  <li>Conducted structured enterprise buyer discovery, B2B workflow benchmarking, and regulatory governance research to validate SaaS and AI commercialization models prior to Hopnock's launch.</li>
+                  <li>Advised founders and early-stage commercial teams on ICP segmentation, pre-sales value framing, and partner-led market entry motions.</li>
                 </ul>
               </div>
 
-              <!-- Node 3: WEG HR Services LLP (Strictly NO 0-1 or 0->1 phrasing) -->
+              <!-- Node 3: WEG HR Services (Strictly NO '0-1' tag) -->
               <div class="timeline-item">
                 <span class="timeline-node"></span>
                 <div class="flex flex-wrap items-baseline justify-between gap-2">
-                  <h4 class="text-sm font-bold leading-snug text-white sm:text-base">Partner / Commercial Operations &amp; Enterprise Client Acquisition</h4>
-                  <span class="font-mono text-[11px] text-muted">Sep 2015 – Nov 2018</span>
+                  <h4 class="text-sm font-bold leading-snug text-white sm:text-base">Partner – Growth &amp; Commercial Operations</h4>
+                  <span class="font-mono text-[11px] text-muted">2018 – 2021</span>
                 </div>
-                <div class="mt-0.5 font-mono text-xs text-muted">WEG HR Services LLP</div>
+                <div class="mt-0.5 font-mono text-xs text-muted">WEG HR Services</div>
                 <ul class="exec-bullets mt-3 text-xs text-zinc-400 sm:text-sm">
-                  <li>Scaled recurring commercial revenue to ₹3.5–4.5L/month across 18+ repeat B2B client accounts through consultative outbound acquisition and disciplined account retention.</li>
+                  <li>Scaled recurring commercial revenue across 18+ repeat B2B client accounts through consultative outbound acquisition and disciplined multi-quarter account retention.</li>
                   <li>Led senior client negotiations, coordinated multi-vendor service delivery, and standardized 30-60-90 day client onboarding playbooks.</li>
                 </ul>
               </div>
 
-              <!-- Node 4: Academic Foundation (Proportional Normal Timeline Node) -->
+              <!-- Node 4: Academic Foundation (Standard Single Node) -->
               <div class="timeline-item">
                 <span class="timeline-node"></span>
                 <div class="flex flex-wrap items-baseline justify-between gap-2">
@@ -899,7 +871,7 @@
                   <span class="font-mono text-[11px] text-muted">Academic Foundation</span>
                 </div>
                 <div class="mt-0.5 font-mono text-xs text-zinc-400">
-                  Dr. C.V. Raman University (CVRU), Kota, Bilaspur &mdash; First Division with Distinction (75.23%)
+                  CVRU, Bilaspur
                 </div>
               </div>
             </div>
@@ -923,9 +895,9 @@
     <!-- =================================================================== -->
     <!-- ANCHORED MINIMALIST ENTERPRISE FOOTER                               -->
     <!-- =================================================================== -->
-    <footer class="site-footer no-print flex flex-col items-center justify-between gap-2 border-t border-borderline py-5 text-center sm:flex-row sm:text-left">
+    <footer class="site-footer flex flex-col items-center justify-between gap-2 border-t border-borderline py-5 text-center sm:flex-row sm:text-left">
       <span class="font-mono text-[11px] tracking-wider text-muted">&copy; 2026 Nitish Rai. All Rights Reserved.</span>
-      <span class="font-mono text-[11px] tracking-wider text-muted">nitishrai.pages.dev &bull; Enterprise GTM</span>
+      <span class="font-mono text-[11px] tracking-wider text-muted">nitishrai.pages.dev &bull; Enterprise GTM &amp; Strategic Partnerships</span>
     </footer>
 
   </div>
@@ -1068,79 +1040,6 @@
           window.setView((currentIndex + 1) % TOTAL_VIEWS);
         }
       }
-
-      /* 2x Retina 2400x720 Brand Logo PNG Generator */
-      window.downloadBrandLogoPng = function () {
-        const canvas = document.createElement('canvas');
-        canvas.width = 2400;
-        canvas.height = 720;
-        const ctx = canvas.getContext('2d');
-        if (!ctx) return;
-
-        // Pure Black Executive Card
-        ctx.fillStyle = '#000000';
-        ctx.fillRect(0, 0, 2400, 720);
-
-        // Crisp 1px-Equivalent Outer Border
-        ctx.strokeStyle = '#222222';
-        ctx.lineWidth = 4;
-        ctx.strokeRect(2, 2, 2396, 716);
-
-        // NR Geometric Monogram Frame
-        ctx.fillStyle = '#0a0a0a';
-        ctx.fillRect(140, 140, 440, 440);
-        ctx.strokeStyle = '#333333';
-        ctx.lineWidth = 4;
-        ctx.strokeRect(140, 140, 440, 440);
-
-        // NR Vector Strokes
-        ctx.strokeStyle = '#FFFFFF';
-        ctx.lineWidth = 20;
-        ctx.lineCap = 'square';
-        ctx.lineJoin = 'miter';
-
-        // Letter N
-        ctx.beginPath();
-        ctx.moveTo(240, 460);
-        ctx.lineTo(240, 260);
-        ctx.lineTo(350, 450);
-        ctx.lineTo(350, 260);
-        ctx.stroke();
-
-        // Letter R
-        ctx.beginPath();
-        ctx.moveTo(395, 460);
-        ctx.lineTo(395, 260);
-        ctx.lineTo(455, 260);
-        ctx.arcTo(495, 260, 495, 305, 42);
-        ctx.arcTo(495, 350, 455, 350, 42);
-        ctx.lineTo(395, 350);
-        ctx.moveTo(445, 350);
-        ctx.lineTo(495, 460);
-        ctx.stroke();
-
-        // Wordmark: NITISH RAI
-        ctx.fillStyle = '#FFFFFF';
-        ctx.font = '700 132px Inter, -apple-system, BlinkMacSystemFont, sans-serif';
-        ctx.fillText('NITISH RAI', 670, 320);
-
-        // Subtitle: STRATEGIC PARTNERSHIPS & GTM
-        ctx.fillStyle = '#A1A1AA';
-        ctx.font = '600 40px "JetBrains Mono", monospace';
-        ctx.fillText('STRATEGIC PARTNERSHIPS & GTM', 674, 405);
-
-        // URL: nitishrai.pages.dev
-        ctx.fillStyle = '#71717A';
-        ctx.font = '500 34px "JetBrains Mono", monospace';
-        ctx.fillText('nitishrai.pages.dev', 674, 480);
-
-        const link = document.createElement('a');
-        link.download = 'nitish-rai-logo.png';
-        link.href = canvas.toDataURL('image/png');
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
-      };
 
       function init() {
         window.setView(0);
