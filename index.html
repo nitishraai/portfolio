@@ -3,132 +3,137 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nitish Rai — Growth, GTM &amp; Strategic Partnerships</title>
+  <title>Nitish Rai — Growth, GTM &amp; Strategic Partnerships | nitishrai.pages.dev</title>
+  <meta name="description" content="Nitish Rai — Director of Growth, GTM &amp; Strategic Partnerships across B2B SaaS, Enterprise AI Governance, Cloud/CX Services, and SI/VAR Channel Ecosystems." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://nitishrai.pages.dev/" />
+
+  <!-- OpenGraph & Social Crawler Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nitishrai.pages.dev/" />
+  <meta property="og:title" content="Nitish Rai — Growth, GTM &amp; Strategic Partnerships" />
+  <meta property="og:description" content="Enterprise GTM architecture, SI/VAR channel ecosystems, co-selling playbooks, and B2B revenue execution." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Nitish Rai — Growth, GTM &amp; Strategic Partnerships" />
+  <meta name="twitter:description" content="Enterprise GTM architecture, SI/VAR channel ecosystems, co-selling playbooks, and B2B revenue execution." />
+
+  <!-- Zero-FOIT Font Preconnect -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    /* Configure dark glassmorphism palette and display/sans font families */
     tailwind.config = {
       darkMode: 'class',
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
           },
           colors: {
-            void: '#070b14',
-            glass: '#0d1424',
-          },
-        },
-      },
+            canvas: '#000000',
+            surface: '#0a0a0a',
+            surfaceHover: '#111111',
+            borderline: '#222222',
+            borderActive: '#444444',
+            muted: '#888888'
+          }
+        }
+      }
     };
   </script>
-  <style>
-    :root {
-      --bg-void: #070b14;
-      --bg-glass: #0d1424;
-      --surface-glass: rgba(13, 20, 36, 0.82);
-      --surface-elevated: rgba(17, 27, 48, 0.92);
-      --border-subtle: rgba(148, 163, 184, 0.16);
-      --border-accent: rgba(34, 211, 238, 0.45);
-    }
 
-    * {
+  <style>
+    /* Strict Minimalist Enterprise Base */
+    *, *::before, *::after {
       box-sizing: border-box;
     }
 
-    html,
-    body {
+    html, body {
       margin: 0;
       padding: 0;
-      min-height: 100%;
-      background-color: var(--bg-void);
-      color: #f1f5f9;
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #000000;
+      color: #d4d4d8;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
       overflow-x: hidden;
     }
 
-    /* Subtle dark glass ambient glow */
-    .ambient-layer {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      pointer-events: none;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 14% 12%, rgba(34, 211, 238, 0.12), transparent 36%),
-        radial-gradient(circle at 86% 20%, rgba(129, 140, 248, 0.13), transparent 40%);
+    /* Full-Viewport Flex Shell with 100dvh */
+    .app-shell {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
     }
 
-    .ambient-orb {
-      position: absolute;
-      border-radius: 9999px;
-      filter: blur(88px);
-      animation: driftOrb 18s ease-in-out infinite alternate;
+    .stage-main {
+      flex: 1 0 auto;
+      padding-bottom: 2.5rem;
     }
 
-    .ambient-orb--a {
-      width: 340px;
-      height: 340px;
-      top: -70px;
-      left: -60px;
-      background: rgba(34, 211, 238, 0.14);
+    .site-footer {
+      margin-top: auto;
     }
 
-    .ambient-orb--b {
-      width: 380px;
-      height: 380px;
-      bottom: -80px;
-      right: -70px;
-      background: rgba(129, 140, 248, 0.14);
-      animation-delay: -7s;
+    /* Tabular Figures for Zero-Jitter Counters */
+    .kpi-number {
+      font-variant-numeric: tabular-nums;
     }
 
-    @keyframes driftOrb {
-      0% {
-        transform: translate3d(0, 0, 0);
-      }
-      100% {
-        transform: translate3d(18px, -14px, 0);
-      }
-    }
-
-    .glass-panel {
-      background: var(--surface-glass);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid var(--border-subtle);
-      box-shadow: 0 22px 54px -26px rgba(2, 6, 23, 0.95);
-    }
-
-    .glass-subcard {
-      background: var(--surface-elevated);
-      border: 1px solid rgba(148, 163, 184, 0.13);
-    }
-
-    .page-view {
+    /* Stage Views */
+    .stage-view {
       display: none;
+      opacity: 0;
     }
 
-    .page-view.is-active {
+    .stage-view.is-active {
       display: block;
-      animation: panelFadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation: panelFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     @keyframes panelFadeIn {
-      0% {
+      from {
         opacity: 0;
-        transform: translateY(8px);
+        transform: translateY(6px);
       }
-      100% {
+      to {
         opacity: 1;
         transform: translateY(0);
       }
     }
 
+    /* GPU-Accelerated ScaleX 11s Progress Underline */
+    .tab-progress-track {
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 100%;
+      height: 2px;
+      background-color: transparent;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .nav-tab[data-active="true"] .tab-progress-track {
+      background-color: #222222;
+    }
+
+    .tab-progress-fill {
+      width: 100%;
+      height: 100%;
+      background-color: #ffffff;
+      transform-origin: left center;
+      transform: scaleX(0);
+      will-change: transform;
+    }
+
+    /* Horizontal Tab Scroller */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -137,922 +142,1019 @@
       scrollbar-width: none;
     }
 
-    @media print {
-      html,
-      body {
-        background: #ffffff !important;
-        color: #0f172a !important;
-        overflow: visible !important;
+    /* FIX 2A: Zero-Overlap Vertical Timeline Nodes */
+    .timeline-stack {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-left: 0.375rem;
+      border-left: 1px solid #262626;
+      padding-bottom: 1.75rem;
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .timeline-node {
+      position: absolute;
+      left: -4.5px;
+      top: 0.42rem;
+      width: 8px;
+      height: 8px;
+      background-color: #52525b;
+      display: block;
+    }
+
+    .timeline-node.is-current {
+      background-color: #ffffff;
+    }
+
+    /* FIX 2B: Zero-Overlap Executive Square Bullet Lists */
+    .exec-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .exec-bullets li {
+      position: relative;
+      padding-left: 1.15rem;
+      line-height: 1.6;
+    }
+
+    .exec-bullets li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #71717a;
+      font-size: 0.75rem;
+      line-height: 1.6;
+    }
+
+    /* Telemetry Progress Bars */
+    .telemetry-track {
+      width: 100%;
+      height: 4px;
+      background-color: #161616;
+      border: 1px solid #222222;
+      overflow: hidden;
+    }
+
+    .telemetry-fill {
+      height: 100%;
+      background-color: #ffffff;
+    }
+
+    /* Reduced Motion Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      .stage-view.is-active {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
       }
-      .ambient-layer,
+      .tab-progress-fill {
+        transition: none !important;
+      }
+    }
+
+    /* Clean Print Stylesheet for PDF CV Export */
+    @media print {
+      @page {
+        margin: 14mm;
+      }
+      html, body {
+        background: #ffffff !important;
+        color: #111111 !important;
+      }
       .no-print {
         display: none !important;
       }
-      .page-view {
+      .app-shell {
+        min-height: auto !important;
+        display: block !important;
+      }
+      .stage-main {
+        padding-bottom: 0 !important;
+      }
+      .stage-view {
         display: none !important;
       }
-      #page-cv {
+      #view-3 {
         display: block !important;
         opacity: 1 !important;
         transform: none !important;
       }
-      .print-sheet {
-        background: #ffffff !important;
-        color: #0f172a !important;
-        border: 1px solid #cbd5e1 !important;
-        box-shadow: none !important;
-      }
-      .print-sheet * {
-        color: #0f172a !important;
-        border-color: #cbd5e1 !important;
+      #view-3 * {
+        color: #111111 !important;
         background: transparent !important;
+        border-color: #cccccc !important;
+      }
+      .telemetry-fill,
+      .timeline-node {
+        background-color: #111111 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .print-only-header {
+        display: block !important;
       }
     }
   </style>
 </head>
-<body class="relative min-h-screen antialiased selection:bg-cyan-400/25 selection:text-cyan-100">
+<body class="bg-canvas text-zinc-300 selection:bg-zinc-800 selection:text-white">
 
-  <!-- Ambient Glass Glow Layer -->
-  <div class="glass-backdrop no-print" aria-hidden="true">
-    <div class="glow-orb glow-orb--cyan"></div>
-    <div class="glow-orb glow-orb--indigo"></div>
-    <div class="glow-orb glow-orb--bottom"></div>
-  </div>
+  <div class="app-shell mx-auto w-full max-w-6xl px-4 sm:px-8 lg:px-12">
 
-  <!-- Compact Top Header -->
-  <header class="no-print sticky top-0 z-30 border-b border-slate-800/85 bg-[#070b14]/85 backdrop-blur-xl">
-    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
-      <div class="flex min-w-0 items-center gap-3">
-        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-cyan-400/35 bg-cyan-400/10 font-display text-xs font-bold text-cyan-300">
-          NR
-        </span>
-        <div class="min-w-0">
-          <h1 class="truncate font-display text-sm font-bold tracking-tight text-white sm:text-base">
-            Nitish Rai
-          </h1>
-          <p class="truncate text-[11px] text-slate-400 sm:text-xs">
-            Growth, GTM &amp; Strategic Partnerships &bull; Bengaluru
-          </p>
+    <!-- =================================================================== -->
+    <!-- FIX 1: RESPONSIVE HEADER (2-ROW ON MOBILE <768px, 1-ROW ON >=768px)  -->
+    <!-- =================================================================== -->
+    <header class="no-print border-b border-borderline py-4 md:py-5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+
+        <!-- ROW 1 (Mobile) / LEFT GROUP (Desktop): Monogram + Always-Visible Name + Mobile Auto Toggle -->
+        <div class="flex items-center justify-between gap-2">
+          <a href="https://nitishrai.pages.dev" class="group flex min-w-0 items-center gap-3 outline-none" aria-label="Nitish Rai Portfolio Home">
+            <!-- 1px-Bordered NR Monogram Box -->
+            <div class="flex h-10 w-10 shrink-0 items-center justify-center border border-borderline bg-surface transition-colors group-hover:border-borderActive">
+              <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M6 25V7L15 24V7" stroke="#FFFFFF" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+                <path d="M19 25V7H23.5C25.8 7 27.2 8.3 27.2 10.6C27.2 12.9 25.8 14.2 23.5 14.2H19M23 14.2L27.2 25" stroke="#FFFFFF" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+              </svg>
+            </div>
+
+            <!-- Always-Visible Wordmark & Subtitle -->
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span class="block whitespace-nowrap text-[1rem] font-bold uppercase tracking-[0.08em] text-white md:text-lg">
+                  NITISH RAI
+                </span>
+                <span class="hidden lg:inline-block font-mono text-[10px] tracking-wider text-zinc-600">|</span>
+                <span class="hidden lg:inline-block font-mono text-[10px] uppercase tracking-widest text-muted">
+                  STRATEGIC PARTNERSHIPS &amp; GTM
+                </span>
+              </div>
+              <div class="block truncate font-mono text-[9.5px] uppercase tracking-wider text-muted md:hidden">
+                STRATEGIC PARTNERSHIPS &amp; GTM
+              </div>
+              <div class="hidden md:block font-mono text-[10px] tracking-widest text-zinc-500">
+                <span class="lg:hidden">STRATEGIC PARTNERSHIPS &amp; GTM &bull; </span>nitishrai.pages.dev
+              </div>
+            </div>
+          </a>
+
+          <!-- Mobile-Only Row 1 Auto Toggle Button -->
+          <button
+            type="button"
+            onclick="toggleAutoCycle()"
+            aria-pressed="true"
+            class="auto-cycle-btn inline-flex h-9 shrink-0 items-center border border-borderline bg-surface px-2.5 font-mono text-[10.5px] font-medium tracking-wider text-zinc-300 transition-colors hover:border-borderActive hover:text-white md:hidden"
+          >
+            [ Auto: <span class="auto-status-text ml-1 font-bold text-white">ON</span> ]
+          </button>
         </div>
-      </div>
 
-      <!-- Auto-Switch Timer Bar + Pause/Play Toggle -->
-      <div class="flex items-center gap-2.5 rounded-2xl border border-slate-800 bg-[#0d1424]/95 px-3 py-1.5">
-        <button
-          type="button"
-          id="auto-play-btn"
-          onclick="toggleAutoSwitch()"
-          class="inline-flex items-center gap-1.5 rounded-lg border border-cyan-400/35 bg-cyan-400/15 px-2.5 py-1 text-[11px] font-semibold text-cyan-200 transition hover:bg-cyan-400/25"
-        >
-          <span id="auto-play-symbol" aria-hidden="true">❚❚</span>
-          <span id="auto-play-text">Auto On</span>
-        </button>
+        <!-- ROW 2 (Mobile) / RIGHT GROUP (Desktop): 4 Direct Contact Icons + Logo PNG + Desktop Auto Toggle -->
+        <div class="mt-[0.625rem] flex items-center justify-between border-t border-[#1a1a1a] pt-[0.625rem] md:mt-0 md:justify-end md:border-t-0 md:pt-0">
+          <!-- 4 Crisp 1px-Bordered SVG Contact Action Buttons -->
+          <div class="flex items-center gap-2">
+            <a
+              href="tel:+917019954764"
+              aria-label="Call +91 7019 954 764"
+              title="Call: +91 7019 954 764"
+              class="flex h-9 w-9 items-center justify-center border border-borderline bg-surface text-zinc-400 transition-colors hover:border-borderActive hover:text-white"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </a>
 
-        <div class="min-w-[112px] sm:min-w-[144px]">
-          <div class="flex items-center justify-between text-[10px] font-medium">
-            <span id="active-page-label" class="truncate font-semibold text-cyan-300">Overview</span>
-            <span id="active-page-counter" class="ml-1 shrink-0 text-slate-400">1 / 4</span>
+            <a
+              href="mailto:nitishraai@live.com"
+              aria-label="Email nitishraai@live.com"
+              title="Email: nitishraai@live.com"
+              class="flex h-9 w-9 items-center justify-center border border-borderline bg-surface text-zinc-400 transition-colors hover:border-borderActive hover:text-white"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="1" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/nitishraai"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn Profile"
+              title="LinkedIn: linkedin.com/in/nitishraai"
+              class="flex h-9 w-9 items-center justify-center border border-borderline bg-surface text-zinc-400 transition-colors hover:border-borderActive hover:text-white"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+
+            <a
+              href="https://wa.me/917019954764"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp Direct"
+              title="WhatsApp: +91 7019 954 764"
+              class="flex h-9 w-9 items-center justify-center border border-borderline bg-surface text-zinc-400 transition-colors hover:border-borderActive hover:text-white"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+            </a>
           </div>
-          <div class="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-slate-800">
-            <div
-              id="switch-progress-bar"
-              class="h-full w-0 bg-gradient-to-r from-cyan-400 to-indigo-400 transition-[width] duration-100 ease-linear"
-            ></div>
+
+          <!-- Logo PNG Export + Desktop Auto Toggle -->
+          <div class="flex items-center gap-2 md:ml-3 md:border-l md:border-borderline md:pl-3">
+            <button
+              type="button"
+              onclick="downloadBrandLogoPng()"
+              title="Download 2400x720 Retina Brand Logo PNG"
+              class="inline-flex h-9 items-center gap-1.5 border border-borderline bg-surface px-3 font-mono text-[10.5px] uppercase tracking-wider text-muted transition-colors hover:border-borderActive hover:text-white"
+            >
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Logo PNG
+            </button>
+
+            <button
+              type="button"
+              onclick="toggleAutoCycle()"
+              aria-pressed="true"
+              class="auto-cycle-btn hidden md:inline-flex h-9 items-center border border-borderline bg-surface px-3 font-mono text-[11px] font-medium tracking-wider text-zinc-300 transition-colors hover:border-borderActive hover:text-white"
+            >
+              [ Auto: <span class="auto-status-text ml-1 font-bold text-white">ON</span> ]
+            </button>
           </div>
         </div>
+
       </div>
+    </header>
 
-      <!-- Direct Action Links: Call, LinkedIn, Email, CV -->
-      <div class="flex items-center gap-1.5 sm:gap-2">
-        <a
-          href="tel:+919800000000"
-          onclick="showToast('Initiating direct call action')"
-          class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/90 bg-[#0d1424] px-2.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-cyan-400/50 hover:text-cyan-200"
-        >
-          <svg class="h-3.5 w-3.5 text-cyan-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-          </svg>
-          <span class="hidden md:inline">Call</span>
-        </a>
+    <!-- =================================================================== -->
+    <!-- HORIZONTAL 4-TAB NAVIGATION BAR WITH 11s SCALEX PROGRESS BAR        -->
+    <!-- =================================================================== -->
+    <nav id="tab-scroller" aria-label="Portfolio Views" class="no-print flex overflow-x-auto no-scrollbar border-b border-borderline">
+      <button
+        type="button"
+        onclick="setView(0)"
+        data-index="0"
+        data-active="true"
+        class="nav-tab relative shrink-0 px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
+      >
+        01. OVERVIEW
+        <span class="tab-progress-track"><span class="tab-progress-fill"></span></span>
+      </button>
 
-        <a
-          href="https://www.linkedin.com/in/nitish-rai-gtm"
-          target="_blank"
-          rel="noopener noreferrer"
-          onclick="showToast('Opening LinkedIn profile')"
-          class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/90 bg-[#0d1424] px-2.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-indigo-400/50 hover:text-indigo-200"
-        >
-          <svg class="h-3.5 w-3.5 text-indigo-300" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
-          </svg>
-          <span class="hidden md:inline">LinkedIn</span>
-        </a>
+      <button
+        type="button"
+        onclick="setView(1)"
+        data-index="1"
+        data-active="false"
+        class="nav-tab relative shrink-0 px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
+      >
+        02. SOLUTIONS &amp; GTM
+        <span class="tab-progress-track"><span class="tab-progress-fill"></span></span>
+      </button>
 
-        <a
-          href="mailto:nitishrai.gtm@gmail.com?subject=Growth%2C%20GTM%20%26%20Strategic%20Partnerships%20%E2%80%94%20Nitish%20Rai"
-          onclick="showToast('Opening email client')"
-          class="inline-flex items-center gap-1.5 rounded-xl border border-slate-700/90 bg-[#0d1424] px-2.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-cyan-400/50 hover:text-cyan-200"
-        >
-          <svg class="h-3.5 w-3.5 text-cyan-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-          </svg>
-          <span class="hidden md:inline">Email</span>
-        </a>
+      <button
+        type="button"
+        onclick="setView(2)"
+        data-index="2"
+        data-active="false"
+        class="nav-tab relative shrink-0 px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
+      >
+        03. CHANNEL &amp; GTM PLAYBOOK
+        <span class="tab-progress-track"><span class="tab-progress-fill"></span></span>
+      </button>
 
-        <button
-          type="button"
-          onclick="selectPage('cv', true)"
-          class="inline-flex items-center gap-1.5 rounded-xl bg-cyan-400 px-3 py-2 text-xs font-semibold text-slate-950 transition hover:bg-cyan-300"
-        >
-          <span>CV</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- 4-Page Selector Strip -->
-    <nav aria-label="Portfolio pages" class="border-t border-slate-800/80 bg-[#070b14]/95 px-4 py-2 sm:px-6">
-      <div class="no-scrollbar mx-auto flex max-w-7xl items-center gap-1.5 overflow-x-auto">
-        <button type="button" data-page-btn="overview" onclick="selectPage('overview', false)" class="page-nav-btn shrink-0 rounded-xl px-3.5 py-1.5 text-xs font-semibold transition">
-          Overview
-        </button>
-        <button type="button" data-page-btn="work" onclick="selectPage('work', false)" class="page-nav-btn shrink-0 rounded-xl px-3.5 py-1.5 text-xs font-semibold transition">
-          Work &amp; Solutions
-        </button>
-        <button type="button" data-page-btn="experience" onclick="selectPage('experience', false)" class="page-nav-btn shrink-0 rounded-xl px-3.5 py-1.5 text-xs font-semibold transition">
-          Experience
-        </button>
-        <button type="button" data-page-btn="cv" onclick="selectPage('cv', false)" class="page-nav-btn shrink-0 rounded-xl px-3.5 py-1.5 text-xs font-semibold transition">
-          CV &amp; Contact
-        </button>
-      </div>
+      <button
+        type="button"
+        onclick="setView(3)"
+        data-index="3"
+        data-active="false"
+        class="nav-tab relative shrink-0 px-4 py-3.5 font-mono text-[11px] font-semibold uppercase tracking-widest text-muted transition-colors hover:text-zinc-200 data-[active=true]:bg-surface data-[active=true]:text-white sm:px-6"
+      >
+        04. CAREER &amp; CV
+        <span class="tab-progress-track"><span class="tab-progress-fill"></span></span>
+      </button>
     </nav>
-  </header>
 
-  <!-- Side-by-Side Split Stage on Both Mobile and Desktop -->
-  <main class="relative z-10 mx-auto max-w-7xl px-3 py-5 sm:px-6 sm:py-7">
-    <div class="grid grid-cols-12 gap-3.5 sm:gap-6 items-start">
+    <!-- =================================================================== -->
+    <!-- MAIN STAGE CONTAINER (Hover / Touch Pauses 11s Cycle)               -->
+    <!-- =================================================================== -->
+    <main
+      id="portfolio-stage"
+      class="stage-main pt-6 sm:pt-8"
+      onmouseenter="setStageHover(true)"
+      onmouseleave="setStageHover(false)"
+      ontouchstart="setStageHover(true)"
+      ontouchend="setStageHover(false)"
+    >
 
-      <!-- Left / Primary Stage Pane (7 cols on mobile, 8 cols on desktop) -->
-      <div class="col-span-7 lg:col-span-8">
-
-        <!-- PAGE 1: OVERVIEW -->
-        <section id="page-overview" class="page-view is-active glass-panel rounded-2xl p-4 sm:rounded-3xl sm:p-8">
-          <div class="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-2.5 py-1 text-[10px] font-semibold text-cyan-200 sm:text-xs">
-            <span>Page 1 of 4</span>
-            <span aria-hidden="true">&bull;</span>
-            <span>Overview</span>
+      <!-- ================================================================= -->
+      <!-- VIEW 1: 01. OVERVIEW                                              -->
+      <!-- ================================================================= -->
+      <section id="view-0" class="stage-view is-active" aria-label="01. Overview">
+        <!-- Rolling Tabular KPI Strip -->
+        <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <div class="border border-borderline bg-surface p-4 sm:p-5">
+            <div class="font-mono text-[10px] uppercase tracking-wider text-muted">Commercial Execution</div>
+            <div class="kpi-number mt-2 text-2xl font-bold text-white sm:text-3xl">
+              <span class="kpi" data-target="6.6" data-decimals="1">6.6</span> <span class="text-sm font-normal text-zinc-400">Yrs</span>
+            </div>
+            <p class="mt-1.5 text-xs text-zinc-500">B2B pipeline &amp; partner growth.</p>
           </div>
 
-          <h2 class="mt-3 font-display text-lg font-bold leading-snug tracking-tight text-white sm:text-3xl lg:text-4xl">
-            B2B Go-To-Market, Enterprise Solution Architecture &amp; Strategic Partnerships
-          </h2>
+          <div class="border border-borderline bg-surface p-4 sm:p-5">
+            <div class="font-mono text-[10px] uppercase tracking-wider text-muted">Enterprise &amp; GTM Focus</div>
+            <div class="kpi-number mt-2 text-2xl font-bold text-white sm:text-3xl">
+              <span class="kpi" data-target="3.5" data-decimals="1">3.5</span>–<span class="kpi" data-target="4.5" data-decimals="1">4.5</span> <span class="text-sm font-normal text-zinc-400">Yrs</span>
+            </div>
+            <p class="mt-1.5 text-xs text-zinc-500">Enterprise SaaS, AI &amp; Strategic Alliances.</p>
+          </div>
 
-          <p class="mt-3 text-xs leading-relaxed text-slate-300 sm:text-[15px]">
-            I am <strong class="font-semibold text-white">Nitish Rai</strong>, <strong class="font-semibold text-white">Director at Hopnock Technologies Private Limited</strong> leading growth, GTM execution, and strategic partnerships from Bengaluru. Across ~6.6 years in B2B commercial roles—including early-stage startup execution at <strong class="font-semibold text-white">Weghr Services</strong>—I help align solution workflows, partner ecosystems, and enterprise deal progression.
+          <div class="border border-borderline bg-surface p-4 sm:p-5">
+            <div class="font-mono text-[10px] uppercase tracking-wider text-muted">Enterprise &amp; Partner Accts</div>
+            <div class="kpi-number mt-2 text-2xl font-bold text-white sm:text-3xl">
+              <span class="kpi" data-target="18" data-decimals="0">18</span>+
+            </div>
+            <p class="mt-1.5 text-xs text-zinc-500">Multi-quarter B2B retention.</p>
+          </div>
+
+          <div class="border border-borderline bg-surface p-4 sm:p-5">
+            <div class="font-mono text-[10px] uppercase tracking-wider text-muted">DPDP Risk Framing</div>
+            <div class="kpi-number mt-2 text-2xl font-bold text-white sm:text-3xl">
+              ₹<span class="kpi" data-target="250" data-decimals="0">250</span> <span class="text-sm font-normal text-zinc-400">Cr</span>
+            </div>
+            <p class="mt-1.5 text-xs text-zinc-500">CISO compliance urgency driver.</p>
+          </div>
+
+          <div class="col-span-2 border border-borderline bg-surface p-4 sm:col-span-1 sm:p-5">
+            <div class="font-mono text-[10px] uppercase tracking-wider text-muted">Initial Wedge ARR</div>
+            <div class="kpi-number mt-2 text-2xl font-bold text-white sm:text-3xl">
+              $<span class="kpi" data-target="60" data-decimals="0">60</span>K
+            </div>
+            <p class="mt-1.5 text-xs text-zinc-500">1,000-seat enterprise entry.</p>
+          </div>
+        </div>
+
+        <!-- Commercial Thesis Block -->
+        <div class="mt-6 border border-borderline bg-surface p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-borderline pb-4">
+            <span class="font-mono text-[11px] font-semibold uppercase tracking-widest text-white">Commercial Thesis</span>
+            <span class="font-mono text-[10px] uppercase tracking-wider text-muted">Director — Growth, GTM &amp; Strategic Partnerships</span>
+          </div>
+          <p class="mt-4 text-base font-medium leading-relaxed text-white sm:text-lg">
+            Most enterprise software deals stall not from weak technology, but from unclear business value.
           </p>
+          <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+            My core focus is bridging the gap between complex technical architectures and board-level commercial urgency—combining quantitative market intelligence, SI/VAR channel ecosystems, and structured pre-sales value engineering to identify high-intent enterprise segments, quantify CFO-ready ROI, and accelerate predictable ARR.
+          </p>
+        </div>
 
-          <div class="mt-4 grid grid-cols-1 gap-2.5 sm:mt-6 sm:grid-cols-3 sm:gap-3.5">
-            <div class="glass-subcard rounded-xl p-3 sm:rounded-2xl sm:p-4">
-              <div class="text-xs font-bold text-cyan-300">B2B GTM &amp; Growth</div>
-              <p class="mt-1 text-[11px] leading-relaxed text-slate-300 sm:text-xs">
-                Target account mapping, buyer positioning, proposal framing, and structured pipeline execution.
-              </p>
-            </div>
-            <div class="glass-subcard rounded-xl p-3 sm:rounded-2xl sm:p-4">
-              <div class="text-xs font-bold text-indigo-300">Solution Architecture</div>
-              <p class="mt-1 text-[11px] leading-relaxed text-slate-300 sm:text-xs">
-                Workflow design, governance guardrails, and clear value narratives for complex enterprise decisions.
-              </p>
-            </div>
-            <div class="glass-subcard rounded-xl p-3 sm:rounded-2xl sm:p-4">
-              <div class="text-xs font-bold text-cyan-300">Strategic Partnerships</div>
-              <p class="mt-1 text-[11px] leading-relaxed text-slate-300 sm:text-xs">
-                Onboarding and co-selling with system integrators, value-added resellers, and domain partners.
-              </p>
-            </div>
+        <!-- 3 Core Impact & Commercial Execution Pillars -->
+        <div class="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3">
+          <div class="border border-borderline bg-surface p-6 transition-colors hover:border-borderActive">
+            <div class="font-mono text-[10px] uppercase tracking-widest text-muted">Core Impact 01</div>
+            <h3 class="mt-2 text-base font-bold text-white">Ecosystem Alliances</h3>
+            <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+              Recruiting, enabling, and governing System Integrators (SIs), Value-Added Resellers (VARs), cloud alliances, and CX/BPM consultancies—converting passive partner agreements into joint GTM bundles and quota-bearing co-sell pipelines.
+            </p>
           </div>
 
-          <div class="mt-5 grid grid-cols-3 gap-2 border-t border-slate-800/85 pt-4 sm:mt-6 sm:gap-4 sm:pt-5">
-            <div>
-              <div class="font-display text-base font-bold text-white sm:text-2xl">
-                <span class="metric-count" data-target="6.6" data-decimals="1" data-suffix="+">6.6+</span>
-              </div>
-              <div class="text-[10px] text-slate-400 sm:text-xs">Yrs B2B Experience</div>
-            </div>
-            <div>
-              <div class="font-display text-base font-bold text-cyan-300 sm:text-2xl">
-                <span class="metric-count" data-target="4" data-decimals="0" data-suffix="">4</span>
-              </div>
-              <div class="text-[10px] text-slate-400 sm:text-xs">Auto-Switch Pages</div>
-            </div>
-            <div>
-              <div class="font-display text-base font-bold text-indigo-300 sm:text-2xl">
-                <span class="metric-count" data-target="3" data-decimals="0" data-suffix="">3</span>
-              </div>
-              <div class="text-[10px] text-slate-400 sm:text-xs">Core Solution Areas</div>
-            </div>
-          </div>
-        </section>
-
-        <!-- PAGE 2: WORK & SOLUTIONS + LIVE STAGING & IMAGE PREVIEW -->
-        <section id="page-work" class="page-view glass-panel rounded-2xl p-4 sm:rounded-3xl sm:p-8">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <span class="text-[10px] font-semibold uppercase tracking-wider text-cyan-300 sm:text-xs">Page 2 of 4 &bull; Work &amp; Solutions</span>
-              <h2 class="mt-0.5 font-display text-lg font-bold text-white sm:text-2xl lg:text-3xl">
-                Solutions, Architecture &amp; Project Staging
-              </h2>
-            </div>
+          <div class="border border-borderline bg-surface p-6 transition-colors hover:border-borderActive">
+            <div class="font-mono text-[10px] uppercase tracking-widest text-muted">Core Impact 02</div>
+            <h3 class="mt-2 text-base font-bold text-white">Go-To-Market &amp; Market Entry</h3>
+            <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+              Architecting repeatable 0→1 market-entry motions across India GCCs, BFSI, FinTech, and enterprise SaaS/cloud segments—from TAM/ICP segmentation and diagnostic audit wedges to competitive battlecards and tiered ARR pricing.
+            </p>
           </div>
 
-          <!-- Active Work & Solutions List -->
-          <div id="work-items-container" class="mt-4 space-y-3"></div>
+          <div class="border border-borderline bg-surface p-6 transition-colors hover:border-borderActive">
+            <div class="font-mono text-[10px] uppercase tracking-widest text-muted">Core Impact 03</div>
+            <h3 class="mt-2 text-base font-bold text-white">Pipeline Acceleration</h3>
+            <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+              Driving multi-threaded CXO engagement, MEDDPICC pipeline qualification, POC success criteria, and pre-emptive InfoSec/DPDP compliance readiness to compress 60–90 day enterprise sales cycles and prevent late-stage forecast slip.
+            </p>
+          </div>
+        </div>
+      </section>
 
-          <!-- Project / Solution Builder + Display Image Upload/URL + Live Preview Card -->
-          <div class="mt-5 rounded-2xl border border-cyan-400/25 bg-[#070b14]/85 p-3.5 sm:mt-6 sm:p-5">
-            <div class="flex items-center justify-between gap-2 border-b border-slate-800/80 pb-2.5">
-              <div>
-                <h3 class="font-display text-sm font-bold text-white sm:text-base">
-                  Add Project / Solution &amp; Preview Display Image
-                </h3>
-                <p class="text-[11px] text-slate-400">
-                  Test new entries or display images live before updating your file on GitHub.
+      <!-- ================================================================= -->
+      <!-- VIEW 2: 02. SOLUTIONS & GTM                                       -->
+      <!-- ================================================================= -->
+      <section id="view-1" class="stage-view" aria-label="02. Solutions and GTM">
+        <div class="space-y-6">
+
+          <!-- Case 01: Enterprise Shadow AI Governance (AI-GUARD OS) -->
+          <article class="border border-borderline bg-surface p-6 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-borderline pb-4">
+              <div class="flex items-center gap-3">
+                <span class="border border-white bg-white px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-black">Case 01</span>
+                <h3 class="text-base font-bold text-white sm:text-lg">Enterprise Shadow AI Governance (AI-GUARD OS)</h3>
+              </div>
+              <span class="font-mono text-[11px] text-muted">B2B SaaS / Enterprise AI &amp; Data Compliance</span>
+            </div>
+
+            <div class="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-3">
+              <div class="border border-borderline bg-canvas p-4">
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">01 / MARKET PROBLEM</div>
+                <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                  Enterprise employees routinely paste proprietary source code, financial models, and customer PII into unmanaged public LLMs—exposing CISOs and Boards to IP leakage and statutory penalties up to <strong class="font-semibold text-white">₹250 Cr under India's DPDP Act 2023</strong>.
                 </p>
               </div>
-              <button
-                type="button"
-                onclick="clearBuilderForm()"
-                class="rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1 text-[11px] font-semibold text-slate-300 hover:border-slate-500"
-              >
-                Reset
-              </button>
-            </div>
 
-            <div class="mt-3.5 grid grid-cols-1 gap-4 xl:grid-cols-12">
-              <!-- Input Form -->
-              <form id="solution-builder-form" onsubmit="addStagedSolution(event)" class="space-y-3 xl:col-span-7">
-                <div>
-                  <label for="sol-title" class="block text-[11px] font-semibold text-slate-300">Project / Solution Title</label>
-                  <input
-                    id="sol-title"
-                    type="text"
-                    required
-                    placeholder="e.g., Enterprise Partner Co-Sell Playbook"
-                    oninput="syncLivePreviewCard()"
-                    class="mt-1 w-full rounded-xl border border-slate-700/90 bg-[#0d1424] px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none"
-                  />
-                </div>
+              <div class="border border-borderline bg-canvas p-4">
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">02 / COMMERCIAL WEDGE</div>
+                <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                  Replaced cold software demos with a <strong class="font-semibold text-white">14-Day Non-Intrusive Threat &amp; DPDP Audit</strong>. Quantifying live employee AI prompt leakage inside the buyer's tenant creates immediate CISO/DPO urgency and unlocks off-cycle security budgets.
+                </p>
+              </div>
 
-                <div>
-                  <label for="sol-track" class="block text-[11px] font-semibold text-slate-300">Category / Track</label>
-                  <select
-                    id="sol-track"
-                    onchange="syncLivePreviewCard()"
-                    class="mt-1 w-full rounded-xl border border-slate-700/90 bg-[#0d1424] px-3 py-2 text-xs text-white focus:border-cyan-400 focus:outline-none"
-                  >
-                    <option value="Enterprise Solution Architecture">Enterprise Solution Architecture</option>
-                    <option value="Shadow AI Governance">Shadow AI Governance</option>
-                    <option value="AI Health Policy Simulation">AI Health Policy Simulation</option>
-                    <option value="B2B GTM &amp; Channel Execution">B2B GTM &amp; Channel Execution</option>
-                  </select>
-                </div>
-
-                <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-                  <div>
-                    <label for="sol-img-url" class="block text-[11px] font-semibold text-slate-300">Display Image URL</label>
-                    <input
-                      id="sol-img-url"
-                      type="text"
-                      placeholder="https://... or relative path"
-                      oninput="handleImageUrlInput(this.value)"
-                      class="mt-1 w-full rounded-xl border border-slate-700/90 bg-[#0d1424] px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none"
-                    />
-                  </div>
-                  <div>
-                    <label for="sol-img-file" class="block text-[11px] font-semibold text-slate-300">Upload Image (FileReader)</label>
-                    <input
-                      id="sol-img-file"
-                      type="file"
-                      accept="image/*"
-                      onchange="handleImageFileInput(event)"
-                      class="mt-1 block w-full text-[11px] text-slate-400 file:mr-2 file:rounded-lg file:border file:border-slate-700 file:bg-slate-800 file:px-2.5 file:py-1.5 file:text-[11px] file:font-semibold file:text-cyan-200 hover:file:bg-slate-700"
-                    />
-                  </div>
-                </div>
-
-                <div>
-                  <label for="sol-summary" class="block text-[11px] font-semibold text-slate-300">Summary &amp; Value</label>
-                  <textarea
-                    id="sol-summary"
-                    rows="2"
-                    required
-                    placeholder="Describe the workflow, governance, or partnership outcome..."
-                    oninput="syncLivePreviewCard()"
-                    class="mt-1 w-full rounded-xl border border-slate-700/90 bg-[#0d1424] px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none"
-                  ></textarea>
-                </div>
-
-                <div class="flex flex-wrap items-center gap-2 pt-1">
-                  <button
-                    type="submit"
-                    class="rounded-xl bg-cyan-400 px-4 py-2 text-xs font-semibold text-slate-950 transition hover:bg-cyan-300"
-                  >
-                    Add Solution to Page
-                  </button>
-                  <button
-                    type="button"
-                    onclick="copySolutionJson()"
-                    class="rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-semibold text-slate-200 transition hover:border-cyan-400/40"
-                  >
-                    Copy JSON
-                  </button>
-                </div>
-              </form>
-
-              <!-- Live Preview Card -->
-              <div class="xl:col-span-5">
-                <div class="text-[11px] font-semibold uppercase tracking-wider text-indigo-300">Live Preview Card</div>
-                <div class="glass-subcard mt-1.5 overflow-hidden rounded-2xl">
-                  <div class="flex h-28 w-full items-center justify-center bg-slate-950/90">
-                    <img
-                      id="live-preview-img"
-                      alt="Live preview display image"
-                      class="hidden h-full w-full object-cover"
-                    />
-                    <span id="live-preview-empty" class="px-3 text-center text-[11px] text-slate-400">
-                      Upload an image or paste a URL to preview display artwork
-                    </span>
-                  </div>
-                  <div class="p-3.5">
-                    <span id="live-preview-track" class="inline-block rounded-md border border-cyan-400/25 bg-cyan-400/10 px-2 py-0.5 text-[10px] font-semibold text-cyan-200">
-                      Enterprise Solution Architecture
-                    </span>
-                    <h4 id="live-preview-title" class="mt-1.5 font-display text-sm font-bold text-white">
-                      Untitled Solution Draft
-                    </h4>
-                    <p id="live-preview-summary" class="mt-1 text-[11px] leading-relaxed text-slate-300">
-                      Your live card preview updates as you type or attach an image.
-                    </p>
-                  </div>
-                </div>
+              <div class="border border-borderline bg-canvas p-4">
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">03 / UNIT ECONOMICS &amp; LAND-EXPAND</div>
+                <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                  Engineered a <strong class="font-semibold text-white">$60,000 ARR</strong> initial enterprise wedge ($5/user/month across 1,000 seats) with 48-hour browser/CASB deployment—enabling rapid expansion across business units within a 60–90 day sales cycle.
+                </p>
               </div>
             </div>
-          </div>
-        </section>
 
-        <!-- PAGE 3: EXPERIENCE -->
-        <section id="page-experience" class="page-view glass-panel rounded-2xl p-4 sm:rounded-3xl sm:p-8">
-          <span class="text-[10px] font-semibold uppercase tracking-wider text-indigo-300 sm:text-xs">Page 3 of 4 &bull; Experience</span>
-          <h2 class="mt-0.5 font-display text-lg font-bold text-white sm:text-2xl lg:text-3xl">
-            Experience &amp; Academic Foundation
-          </h2>
-
-          <div class="mt-4 space-y-3 sm:space-y-4">
-            <div class="glass-subcard rounded-xl p-3.5 sm:rounded-2xl sm:p-5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div>
-                  <h3 class="font-display text-sm font-bold text-white sm:text-lg">Director — Growth, GTM &amp; Strategic Partnerships</h3>
-                  <div class="text-xs font-semibold text-cyan-300">Hopnock Technologies Private Limited</div>
-                </div>
-                <span class="rounded-lg border border-cyan-400/25 bg-cyan-400/10 px-2.5 py-0.5 text-[10px] font-semibold text-cyan-200">
-                  Current Role
-                </span>
-              </div>
-              <p class="mt-2.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
-                Leading B2B growth strategy, go-to-market positioning, partnership outreach, and commercial deal alignment across enterprise and mid-market accounts.
-              </p>
-            </div>
-
-            <div class="glass-subcard rounded-xl p-3.5 sm:rounded-2xl sm:p-5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div>
-                  <h3 class="font-display text-sm font-bold text-white sm:text-lg">Early-Stage Startup &amp; Commercial Execution</h3>
-                  <div class="text-xs font-semibold text-indigo-300">Weghr Services</div>
-                </div>
-                <span class="rounded-lg border border-indigo-400/25 bg-indigo-500/10 px-2.5 py-0.5 text-[10px] font-semibold text-indigo-200">
-                  Startup Experience
-                </span>
-              </div>
-              <p class="mt-2.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
-                Built hands-on commercial and operational habits in an early-stage startup environment covering client coordination, partnerships, and structured follow-through.
-              </p>
-            </div>
-
-            <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              <div class="glass-subcard rounded-xl p-3.5 sm:rounded-2xl sm:p-4">
-                <div class="text-[10px] font-semibold uppercase tracking-wider text-cyan-300">Bachelor Degree</div>
-                <div class="mt-1 font-display text-xs font-bold text-white sm:text-base">Bachelor of Computer Applications (BCA)</div>
-                <div class="mt-0.5 text-[11px] text-slate-300 sm:text-xs">Dr. C.V. Raman University (CVRU), Kota, Bilaspur</div>
-              </div>
-              <div class="glass-subcard rounded-xl p-3.5 sm:rounded-2xl sm:p-4">
-                <div class="text-[10px] font-semibold uppercase tracking-wider text-indigo-300">Senior Secondary</div>
-                <div class="mt-1 font-display text-xs font-bold text-white sm:text-base">Senior Secondary (Class XII)</div>
-                <div class="mt-0.5 text-[11px] text-slate-300 sm:text-xs">National Institute of Open Schooling (NIOS)</div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- PAGE 4: CV & CONTACT -->
-        <section id="page-cv" class="page-view glass-panel print-sheet rounded-2xl p-4 sm:rounded-3xl sm:p-8">
-          <div class="no-print flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3.5">
-            <div>
-              <span class="text-[10px] font-semibold uppercase tracking-wider text-cyan-300 sm:text-xs">Page 4 of 4 &bull; CV &amp; Contact</span>
-              <h2 class="font-display text-lg font-bold text-white sm:text-2xl">Nitish Rai — Curriculum Vitae</h2>
-            </div>
-            <div class="flex flex-wrap items-center gap-2">
-              <button
-                type="button"
-                onclick="downloadCvDocument()"
-                class="rounded-xl border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-cyan-400/40"
-              >
-                Download CV
-              </button>
-              <button
-                type="button"
-                onclick="window.print()"
-                class="rounded-xl bg-cyan-400 px-3.5 py-1.5 text-xs font-semibold text-slate-950 transition hover:bg-cyan-300"
-              >
-                Print / Save PDF
-              </button>
-            </div>
-          </div>
-
-          <div class="mt-4 space-y-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
-            <div class="flex flex-col justify-between gap-2 border-b border-slate-800/80 pb-3 sm:flex-row sm:items-end">
+            <div class="mt-5 grid grid-cols-2 gap-3 border-t border-borderline pt-4 sm:grid-cols-4">
               <div>
-                <h3 class="font-display text-lg font-bold text-white sm:text-xl">Nitish Rai</h3>
-                <p class="font-medium text-cyan-300">Growth, GTM &amp; Strategic Partnerships &bull; Enterprise Solution Framing</p>
-                <p class="text-[11px] text-slate-400">Bengaluru, Karnataka, India &bull; ~6.6 Years B2B Experience</p>
+                <div class="font-mono text-[10px] uppercase text-muted">Economic Buyer</div>
+                <div class="mt-1 text-xs font-semibold text-white sm:text-sm">CISO / CIO / DPO</div>
               </div>
-              <div class="text-[11px] text-slate-300 sm:text-right">
-                <div>Phone: +91 98000 00000</div>
-                <div>Email: nitishrai.gtm@gmail.com</div>
-                <div>LinkedIn: linkedin.com/in/nitish-rai-gtm</div>
+              <div>
+                <div class="font-mono text-[10px] uppercase text-muted">Entry Wedge</div>
+                <div class="mt-1 text-xs font-semibold text-white sm:text-sm">14-Day DPDP Threat Audit</div>
+              </div>
+              <div>
+                <div class="font-mono text-[10px] uppercase text-muted">Initial Wedge ARR</div>
+                <div class="mt-1 text-xs font-semibold text-white sm:text-sm">$60,000 ARR (1K Seats)</div>
+              </div>
+              <div>
+                <div class="font-mono text-[10px] uppercase text-muted">Target Verticals</div>
+                <div class="mt-1 text-xs font-semibold text-white sm:text-sm">India GCCs, BFSI &amp; FinTech</div>
               </div>
             </div>
+          </article>
 
-            <div>
-              <h4 class="text-[11px] font-bold uppercase tracking-wider text-cyan-300">Executive Summary</h4>
-              <p class="mt-1">
-                B2B commercial and GTM leader with ~6.6 years of experience across growth execution, strategic partnerships, and enterprise solution framing. Focused on translating technical capabilities and partner ecosystems into repeatable pipeline and revenue outcomes.
-              </p>
+          <!-- Case 02: Partner Co-Sell & Cloud/CX GTM Architecture -->
+          <article class="border border-borderline bg-surface p-6 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-borderline pb-4">
+              <div class="flex items-center gap-3">
+                <span class="border border-borderActive px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-white">Case 02</span>
+                <h3 class="text-base font-bold text-white sm:text-lg">Partner Co-Sell &amp; Cloud/CX GTM Architecture</h3>
+              </div>
+              <span class="font-mono text-[11px] text-muted">SIs / VARs / Cloud &amp; CX Transformation</span>
             </div>
 
-            <div>
-              <h4 class="text-[11px] font-bold uppercase tracking-wider text-indigo-300">Career &amp; Education</h4>
-              <ul class="mt-1.5 list-disc space-y-1.5 pl-4">
-                <li><strong class="text-white">Director — Growth, GTM &amp; Strategic Partnerships</strong>, Hopnock Technologies Private Limited</li>
-                <li><strong class="text-white">Early-Stage Startup &amp; Commercial Execution</strong>, Weghr Services</li>
-                <li><strong class="text-white">BCA</strong>, Dr. C.V. Raman University (CVRU), Kota, Bilaspur</li>
-                <li><strong class="text-white">Class XII (Senior Secondary)</strong>, National Institute of Open Schooling (NIOS)</li>
-              </ul>
+            <div class="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-3">
+              <div class="border border-borderline bg-canvas p-4">
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">01 / MARKET PROBLEM</div>
+                <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                  Direct enterprise outbound faces steep CAC and 6–9 month vendor empanelment queues, while traditional reseller MoUs stall because partners lack packaged vertical propositions, margin clarity, and pre-sales field support.
+                </p>
+              </div>
+
+              <div class="border border-borderline bg-canvas p-4">
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">02 / COMMERCIAL WEDGE</div>
+                <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                  Packaged SaaS, AI governance, and cloud/CX modernization into <strong class="font-semibold text-white">Partner-Ready Solution Bundles</strong>—giving SIs and VARs high-margin advisory, deployment, and managed services attach inside existing enterprise accounts.
+                </p>
+              </div>
+
+              <div class="border border-borderline bg-canvas p-4">
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-zinc-400">03 / UNIT ECONOMICS &amp; LAND-EXPAND</div>
+                <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                  Established structured account mapping, CRM deal registration, and co-branded RFP templates—converting single-project pilots into multi-quarter recurring retainers across <strong class="font-semibold text-white">18+ repeat B2B accounts</strong>.
+                </p>
+              </div>
             </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- VIEW 3: 03. CHANNEL & GTM PLAYBOOK                                -->
+      <!-- ================================================================= -->
+      <section id="view-2" class="stage-view" aria-label="03. Channel and GTM Playbook">
+        <div class="border border-borderline bg-surface p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-borderline pb-4">
+            <span class="font-mono text-[11px] font-semibold uppercase tracking-widest text-white">Active Operating Methodology</span>
+            <span class="font-mono text-[10px] uppercase tracking-wider text-muted">SIs &bull; VARs &bull; Cloud &bull; CX Ecosystems</span>
           </div>
-        </section>
-
-      </div>
-
-      <!-- Right / Companion Split Pane (5 cols on mobile, 4 cols on desktop) -->
-      <aside class="no-print col-span-5 lg:col-span-4">
-        <div class="glass-panel rounded-2xl p-3.5 sm:rounded-3xl sm:p-6">
-          <div class="flex flex-wrap items-center justify-between gap-1.5">
-            <span class="text-[10px] font-semibold uppercase tracking-wider text-indigo-300 sm:text-xs">Split Navigator</span>
-            <span id="cycle-state-pill" class="rounded-full border border-cyan-400/25 bg-cyan-400/10 px-2 py-0.5 text-[10px] font-semibold text-cyan-200">
-              6s Timer Active
-            </span>
-          </div>
-
-          <h3 id="side-panel-heading" class="mt-2.5 font-display text-sm font-bold text-white sm:text-lg">
-            Overview
-          </h3>
-          <p id="side-panel-copy" class="mt-1 text-[11px] leading-relaxed text-slate-300 sm:text-xs">
-            Core B2B GTM positioning, solution architecture scope, and strategic partnership focus.
+          <p class="mt-4 text-sm leading-relaxed text-zinc-400">
+            Channel ecosystems fail when managed as passive logo sign-ups. This operating framework aligns partner tiering, 30-60-90 day activation, and MEDDPICC deal governance so direct enterprise sales and external channel partners execute as a single predictable revenue engine.
           </p>
+        </div>
 
-          <!-- Direct 4-Page Controls -->
-          <div class="mt-3.5 grid grid-cols-1 gap-1.5 sm:grid-cols-2 sm:gap-2">
-            <button type="button" onclick="selectPage('overview', true)" class="glass-subcard rounded-xl px-2.5 py-2 text-left text-[11px] font-semibold text-slate-200 transition hover:border-cyan-400/45 hover:text-cyan-200 sm:px-3 sm:text-xs">
-              1. Overview
-            </button>
-            <button type="button" onclick="selectPage('work', true)" class="glass-subcard rounded-xl px-2.5 py-2 text-left text-[11px] font-semibold text-slate-200 transition hover:border-cyan-400/45 hover:text-cyan-200 sm:px-3 sm:text-xs">
-              2. Work &amp; Solutions
-            </button>
-            <button type="button" onclick="selectPage('experience', true)" class="glass-subcard rounded-xl px-2.5 py-2 text-left text-[11px] font-semibold text-slate-200 transition hover:border-indigo-400/45 hover:text-indigo-200 sm:px-3 sm:text-xs">
-              3. Experience
-            </button>
-            <button type="button" onclick="selectPage('cv', true)" class="glass-subcard rounded-xl px-2.5 py-2 text-left text-[11px] font-semibold text-slate-200 transition hover:border-cyan-400/45 hover:text-cyan-200 sm:px-3 sm:text-xs">
-              4. CV &amp; Contact
-            </button>
+        <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-3">
+          <!-- Pillar 1: Partner Tiering Architecture -->
+          <div class="border border-borderline bg-surface p-6">
+            <div class="flex items-center justify-between border-b border-borderline pb-3">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">01 / Partner Tiering Architecture</span>
+              <span class="font-mono text-[10px] text-muted">Ecosystem</span>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-zinc-400">
+              Structuring partner incentives by delivery depth and executive account reach to protect margins and prevent channel conflict:
+            </p>
+            <ul class="exec-bullets mt-4 text-sm text-zinc-400">
+              <li>
+                <strong class="font-semibold text-white">Referral &amp; Advisory Partners:</strong> Boutique consultancies, vCISOs, and CX advisors introducing warm CXO opportunities with transparent finder fees.
+              </li>
+              <li>
+                <strong class="font-semibold text-white">Co-Sell &amp; Cloud Alliance Partners:</strong> Cloud resellers and tech alliances executing joint account mapping, co-marketing, and marketplace co-sell motions.
+              </li>
+              <li>
+                <strong class="font-semibold text-white">Implementation SIs &amp; VARs:</strong> Certified regional SIs and VARs scoping, deploying, and managing enterprise renewals with recurring services attach.
+              </li>
+            </ul>
           </div>
 
-          <div class="mt-4 border-t border-slate-800/80 pt-3.5 text-[11px] sm:text-xs">
-            <div class="font-semibold uppercase tracking-wider text-slate-400">Snapshot</div>
-            <div class="mt-2 space-y-1.5">
-              <div class="glass-subcard flex items-center justify-between rounded-xl px-2.5 py-1.5">
-                <span class="text-slate-400">Role</span>
-                <span class="font-semibold text-white">Director</span>
-              </div>
-              <div class="glass-subcard flex items-center justify-between rounded-xl px-2.5 py-1.5">
-                <span class="text-slate-400">Company</span>
-                <span class="font-semibold text-cyan-200">Hopnock</span>
-              </div>
-              <div class="glass-subcard flex items-center justify-between rounded-xl px-2.5 py-1.5">
-                <span class="text-slate-400">Experience</span>
-                <span class="font-semibold text-indigo-200">~6.6 Years</span>
-              </div>
+          <!-- Pillar 2: 30-60-90 Day Partner Activation Engine -->
+          <div class="border border-borderline bg-surface p-6">
+            <div class="flex items-center justify-between border-b border-borderline pb-3">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">02 / 30-60-90 Activation Engine</span>
+              <span class="font-mono text-[10px] text-muted">Velocity</span>
             </div>
+            <p class="mt-3 text-xs leading-relaxed text-zinc-400">
+              Moving newly onboarded SIs and VARs from signed agreement to first qualified enterprise opportunity within 90 days:
+            </p>
+            <ul class="exec-bullets mt-4 text-sm text-zinc-400">
+              <li>
+                <strong class="font-semibold text-white">Days 1–30 (Enablement &amp; Fit):</strong> Deliver 90-minute sales and pre-sales bootcamps, objection-handling battlecards, and joint vertical pitch decks.
+              </li>
+              <li>
+                <strong class="font-semibold text-white">Days 31–60 (Account Mapping &amp; Wedge):</strong> Cross-match top 25 target accounts per partner rep and launch co-branded 14-day diagnostic audit campaigns.
+              </li>
+              <li>
+                <strong class="font-semibold text-white">Days 61–90 (Joint POCs &amp; QBRs):</strong> Co-deliver executive POCs, enforce CRM deal registration, and track pipeline conversion KPIs in formal QBRs.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pillar 3: MEDDPICC Enterprise Deal Discipline -->
+          <div class="border border-borderline bg-surface p-6">
+            <div class="flex items-center justify-between border-b border-borderline pb-3">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-white">03 / MEDDPICC Deal Discipline</span>
+              <span class="font-mono text-[10px] text-muted">Execution</span>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-zinc-400">
+              Rigorous enterprise pipeline qualification built to eliminate late-stage deal slip and clear InfoSec and procurement gates:
+            </p>
+            <ul class="exec-bullets mt-4 text-sm text-zinc-400">
+              <li>
+                <strong class="font-semibold text-white">Stage-Gate Qualification:</strong> Mandatory verification of quantifiable Metrics, Economic Buyer access, Decision Criteria, and Paper Process prior to commit.
+              </li>
+              <li>
+                <strong class="font-semibold text-white">Multi-Threaded Buyer Alignment:</strong> Parallel engagement across Technical Champions, CISO/InfoSec evaluators, and CFO/Procurement budget owners.
+              </li>
+              <li>
+                <strong class="font-semibold text-white">Pre-Emptive InfoSec &amp; MAPs:</strong> Standardized DPDP/GDPR data-flow architecture sheets and Mutual Action Plans (MAPs) that compress legal redlines.
+              </li>
+            </ul>
           </div>
         </div>
-      </aside>
+      </section>
 
-    </div>
-  </main>
+      <!-- ================================================================= -->
+      <!-- VIEW 4: 04. CAREER & CV                                           -->
+      <!-- ================================================================= -->
+      <section id="view-3" class="stage-view" aria-label="04. Career and CV">
+        <div class="border border-borderline bg-surface p-6 sm:p-8">
 
-  <!-- Toast Status Message -->
-  <div
-    id="status-toast"
-    role="status"
-    aria-live="polite"
-    class="no-print fixed bottom-4 right-4 z-50 hidden max-w-xs rounded-2xl border border-cyan-400/40 bg-[#0d1424]/95 px-4 py-2.5 text-xs font-semibold text-cyan-100 shadow-2xl backdrop-blur-xl"
-  ></div>
+          <!-- Print-Only Executive CV Header -->
+          <div class="print-only-header hidden border-b border-borderline pb-4 mb-6">
+            <div class="text-2xl font-bold text-white">NITISH RAI</div>
+            <div class="mt-1 font-mono text-xs text-zinc-400">
+              Director — Growth, GTM &amp; Strategic Partnerships | +91 7019 954 764 | nitishraai@live.com | linkedin.com/in/nitishraai | nitishrai.pages.dev
+            </div>
+          </div>
+
+          <!-- Top Action Bar -->
+          <div class="flex flex-col justify-between gap-4 border-b border-borderline pb-6 sm:flex-row sm:items-center">
+            <div>
+              <div class="font-mono text-[10px] uppercase tracking-widest text-muted">Career Telemetry &amp; Executive Chronology</div>
+              <p class="mt-1 text-sm text-zinc-300">
+                Commercial capability allocation, enterprise deal mechanics, and verified track record.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="window.print()"
+              class="no-print inline-flex shrink-0 items-center justify-center gap-2 border border-white bg-white px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-zinc-200"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+                <polyline points="6 9 6 2 18 2 18 9" />
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                <rect x="6" y="14" width="12" height="8" />
+              </svg>
+              Print / Save PDF CV
+            </button>
+          </div>
+
+          <!-- Telemetry Grid: Capability Bars + Enterprise Deal Mechanics & Target ICP -->
+          <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
+            <!-- Left: Capability Telemetry Bars -->
+            <div class="border border-borderline bg-canvas p-5">
+              <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-white">Capability Telemetry &amp; Execution Focus</div>
+              <div class="mt-5 space-y-4">
+                <div>
+                  <div class="flex justify-between font-mono text-xs text-zinc-300">
+                    <span>Channel &amp; SI/VAR Ecosystems</span>
+                    <span class="text-white">95%</span>
+                  </div>
+                  <div class="telemetry-track mt-1.5"><div class="telemetry-fill" style="width: 95%;"></div></div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between font-mono text-xs text-zinc-300">
+                    <span>B2B Enterprise &amp; SaaS Sales</span>
+                    <span class="text-white">92%</span>
+                  </div>
+                  <div class="telemetry-track mt-1.5"><div class="telemetry-fill" style="width: 92%;"></div></div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between font-mono text-xs text-zinc-300">
+                    <span>Pre-Sales &amp; GTM Architecture</span>
+                    <span class="text-white">90%</span>
+                  </div>
+                  <div class="telemetry-track mt-1.5"><div class="telemetry-fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between font-mono text-xs text-zinc-300">
+                    <span>Cloud &amp; CX Transformation Solutions</span>
+                    <span class="text-white">88%</span>
+                  </div>
+                  <div class="telemetry-track mt-1.5"><div class="telemetry-fill" style="width: 88%;"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Enterprise Deal Mechanics & Target ICP -->
+            <div class="flex flex-col justify-between border border-borderline bg-canvas p-5">
+              <div class="font-mono text-[10px] font-semibold uppercase tracking-widest text-white">Enterprise Deal Mechanics &amp; Target ICP</div>
+              <div class="mt-4 divide-y divide-borderline">
+                <div class="flex items-center justify-between py-3">
+                  <span class="font-mono text-xs uppercase text-muted">Sales Cycle</span>
+                  <span class="font-mono text-xs font-bold text-white sm:text-sm">60–90 Days</span>
+                </div>
+                <div class="flex items-center justify-between py-3">
+                  <span class="font-mono text-xs uppercase text-muted">Wedge Deal Size</span>
+                  <span class="font-mono text-xs font-bold text-white sm:text-sm">$60K+ ARR</span>
+                </div>
+                <div class="flex items-start justify-between gap-4 py-3">
+                  <span class="shrink-0 font-mono text-xs uppercase text-muted">Target ICP</span>
+                  <span class="text-right text-xs font-semibold leading-snug text-white sm:text-sm">
+                    India GCCs, BFSI, FinTech, Mid-Market &amp; Enterprise SaaS/Cloud
+                  </span>
+                </div>
+                <div class="flex items-start justify-between gap-4 pt-3">
+                  <span class="shrink-0 font-mono text-xs uppercase text-muted">Motion Mix</span>
+                  <span class="text-right font-mono text-xs text-zinc-300">
+                    Direct CXO Outbound + SI/VAR Co-Sell
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Executive Chronology & Academic Foundation (Zero-Overlap Timeline + Bullets) -->
+          <div class="mt-8">
+            <div class="border-b border-borderline pb-2 font-mono text-[10px] font-semibold uppercase tracking-widest text-white">
+              Executive Chronology &amp; Academic Foundation
+            </div>
+
+            <div class="timeline-stack mt-6">
+              <!-- Node 1: Hopnock Technologies -->
+              <div class="timeline-item">
+                <span class="timeline-node is-current"></span>
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm font-bold leading-snug text-white sm:text-base">Director – Growth, GTM &amp; Strategic Partnerships</h4>
+                  <span class="font-mono text-[11px] font-medium text-white">Jul 2023 – Present</span>
+                </div>
+                <div class="mt-0.5 font-mono text-xs text-muted">Hopnock Technologies</div>
+                <ul class="exec-bullets mt-3 text-xs text-zinc-400 sm:text-sm">
+                  <li>Architected end-to-end GTM strategy, ICP segmentation, and commercial positioning across B2B SaaS, Enterprise AI governance (AI-GUARD OS), and cloud/CX transformation offerings.</li>
+                  <li>Built and managed strategic partnerships across System Integrators (SIs), cloud providers, and advisory ecosystems—structuring joint GTM bundles, co-sell motions, and partner enablement battlecards.</li>
+                  <li>Designed the 14-Day Threat &amp; DPDP Compliance Audit wedge, translating statutory compliance exposure (₹250 Cr DPDP risk) into $60,000+ ARR enterprise pipeline opportunities.</li>
+                </ul>
+              </div>
+
+              <!-- Node 2: Macroeconomic Research, Public Policy Study & Pre-Venture GTM Incubation -->
+              <div class="timeline-item">
+                <span class="timeline-node"></span>
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm font-bold leading-snug text-white sm:text-base">Macroeconomic Research, Public Policy Study &amp; Pre-Venture GTM Incubation</h4>
+                  <span class="font-mono text-[11px] text-muted">Nov 2018 – Jun 2023</span>
+                </div>
+                <div class="mt-0.5 font-mono text-xs text-muted">Independent Research &amp; Venture Thesis Validation</div>
+                <ul class="exec-bullets mt-3 text-xs text-zinc-400 sm:text-sm">
+                  <li>Dedicated full-time period to structured macroeconomic analysis, regulatory governance study, and quantitative commercial research.</li>
+                  <li>Conducted B2B workflow benchmarking and enterprise buyer discovery to validate SaaS/AI commercialization models prior to Hopnock's launch.</li>
+                </ul>
+              </div>
+
+              <!-- Node 3: WEG HR Services LLP (Strictly NO 0-1 or 0->1 phrasing) -->
+              <div class="timeline-item">
+                <span class="timeline-node"></span>
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm font-bold leading-snug text-white sm:text-base">Partner / Commercial Operations &amp; Enterprise Client Acquisition</h4>
+                  <span class="font-mono text-[11px] text-muted">Sep 2015 – Nov 2018</span>
+                </div>
+                <div class="mt-0.5 font-mono text-xs text-muted">WEG HR Services LLP</div>
+                <ul class="exec-bullets mt-3 text-xs text-zinc-400 sm:text-sm">
+                  <li>Scaled recurring commercial revenue to ₹3.5–4.5L/month across 18+ repeat B2B client accounts through consultative outbound acquisition and disciplined account retention.</li>
+                  <li>Led senior client negotiations, coordinated multi-vendor service delivery, and standardized 30-60-90 day client onboarding playbooks.</li>
+                </ul>
+              </div>
+
+              <!-- Node 4: Academic Foundation (Proportional Normal Timeline Node) -->
+              <div class="timeline-item">
+                <span class="timeline-node"></span>
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm font-bold leading-snug text-white sm:text-base">Bachelor of Computer Applications (BCA)</h4>
+                  <span class="font-mono text-[11px] text-muted">Academic Foundation</span>
+                </div>
+                <div class="mt-0.5 font-mono text-xs text-zinc-400">
+                  Dr. C.V. Raman University (CVRU), Kota, Bilaspur &mdash; First Division with Distinction (75.23%)
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Verified Contact Links -->
+          <div class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-borderline pt-5 font-mono text-xs text-zinc-400">
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+              <a href="tel:+917019954764" class="transition-colors hover:text-white">+91 7019 954 764</a>
+              <a href="mailto:nitishraai@live.com" class="transition-colors hover:text-white">nitishraai@live.com</a>
+              <a href="https://www.linkedin.com/in/nitishraai" target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-white">linkedin.com/in/nitishraai</a>
+              <a href="https://nitishrai.pages.dev" class="transition-colors hover:text-white">nitishrai.pages.dev</a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- =================================================================== -->
+    <!-- ANCHORED MINIMALIST ENTERPRISE FOOTER                               -->
+    <!-- =================================================================== -->
+    <footer class="site-footer no-print flex flex-col items-center justify-between gap-2 border-t border-borderline py-5 text-center sm:flex-row sm:text-left">
+      <span class="font-mono text-[11px] tracking-wider text-muted">&copy; 2026 Nitish Rai. All Rights Reserved.</span>
+      <span class="font-mono text-[11px] tracking-wider text-muted">nitishrai.pages.dev &bull; Enterprise GTM</span>
+    </footer>
+
+  </div>
 
   <script>
-    /**
-     * Four auto-switching portfolio pages and companion inspector metadata.
-     */
-    const PORTFOLIO_PAGES = [
-      {
-        id: 'overview',
-        label: 'Overview',
-        sideHeading: 'Overview & Positioning',
-        sideCopy: 'B2B GTM execution, enterprise solution architecture, and strategic partnerships from Bengaluru.'
-      },
-      {
-        id: 'work',
-        label: 'Work & Solutions',
-        sideHeading: 'Work & Solution Staging',
-        sideCopy: 'Enterprise solution architecture, Shadow AI governance, health policy simulation, and live image staging.'
-      },
-      {
-        id: 'experience',
-        label: 'Experience',
-        sideHeading: 'Experience & Education',
-        sideCopy: 'Hopnock Technologies leadership, Weghr Services startup background, BCA (CVRU), and NIOS Class XII.'
-      },
-      {
-        id: 'cv',
-        label: 'CV & Contact',
-        sideHeading: 'CV & Direct Contact',
-        sideCopy: 'Print-ready resume, standalone HTML download, and direct call, LinkedIn, and email actions.'
-      }
-    ];
+    (function () {
+      const TOTAL_VIEWS = 4;
+      const CYCLE_DURATION_MS = 11000;
+      const TICK_MS = 50;
 
-    const WORK_SOLUTIONS = [
-      {
-        id: 'sol-arch',
-        track: 'Enterprise Solution Architecture',
-        title: 'Enterprise Solution Architecture & Workflow Framing',
-        summary: 'Designs end-to-end B2B workflow architecture, integration checkpoints, and commercial ROI narratives for complex enterprise deals.',
-        imageSrc: ''
-      },
-      {
-        id: 'sol-gov',
-        track: 'Shadow AI Governance',
-        title: 'Shadow AI Governance & Guardrail Framework',
-        summary: 'Defines practical AI usage policies, approved model boundaries, data access controls, and compliance checklists for enterprise teams.',
-        imageSrc: ''
-      },
-      {
-        id: 'sol-policy',
-        track: 'AI Health Policy Simulation',
-        title: 'AI-Driven Health Policy Simulation Framework',
-        summary: 'Simulates healthcare and hospitalisation scenarios across policy terms, deductibles, and coverage limits to clarify buyer decisions.',
-        imageSrc: ''
-      }
-    ];
+      let currentIndex = 0;
+      let elapsedMs = 0;
+      let autoCycleOn = true;
+      let isHovered = false;
+      let kpisAnimated = false;
+      let timerId = null;
 
-    const AUTO_INTERVAL_MS = 6000;
-    const STEP_MS = 100;
-
-    let activeIndex = 0;
-    let autoSwitchEnabled = true;
-    let elapsedMs = 0;
-    let draftImageData = '';
-    let draftImageLabel = '';
-
-    /**
-     * Renders a specific page by index and synchronizes nav buttons, header status,
-     * side navigator copy, and metric counters.
-     */
-    function renderPageByIndex(index, resetProgress = true) {
-      const total = PORTFOLIO_PAGES.length;
-      const safeIdx = ((index % total) + total) % total;
-      activeIndex = safeIdx;
-
-      if (resetProgress) {
-        elapsedMs = 0;
-        updateProgressBar();
-      }
-
-      const pageMeta = PORTFOLIO_PAGES[safeIdx];
-
-      document.querySelectorAll('.page-view').forEach((section) => {
-        section.classList.remove('is-active');
-      });
-
-      const targetSection = document.getElementById(`page-${pageMeta.id}`);
-      if (targetSection) {
-        targetSection.classList.add('is-active');
-      }
-
-      document.querySelectorAll('.page-nav-btn').forEach((btn) => {
-        const isCurrent = btn.getAttribute('data-page-btn') === pageMeta.id;
-        btn.className = isCurrent
-          ? 'page-nav-btn shrink-0 rounded-xl px-3.5 py-1.5 text-xs font-semibold transition bg-cyan-400 text-slate-950'
-          : 'page-nav-btn shrink-0 rounded-xl px-3.5 py-1.5 text-xs font-semibold transition text-slate-300 hover:bg-slate-800/80 hover:text-white';
-      });
-
-      document.getElementById('active-page-label').textContent = pageMeta.label;
-      document.getElementById('active-page-counter').textContent = `${safeIdx + 1} / ${total}`;
-      document.getElementById('side-panel-heading').textContent = pageMeta.sideHeading;
-      document.getElementById('side-panel-copy').textContent = pageMeta.sideCopy;
-
-      if (pageMeta.id === 'overview') {
-        animateOverviewCounters();
-      } else if (pageMeta.id === 'work') {
-        renderWorkItems();
-        syncLivePreviewCard();
-      }
-    }
-
-    /**
-     * Manual click handler for top nav tabs, CV button, or side split buttons.
-     * Pauses auto-switching on explicit selection so the visitor can read or print.
-     */
-    function selectPage(pageId, pauseAuto = true) {
-      const idx = PORTFOLIO_PAGES.findIndex((p) => p.id === pageId);
-      if (idx === -1) return;
-
-      if (pauseAuto && autoSwitchEnabled) {
-        autoSwitchEnabled = false;
-        syncAutoSwitchUi();
-      }
-      renderPageByIndex(idx, true);
-    }
-
-    function toggleAutoSwitch() {
-      autoSwitchEnabled = !autoSwitchEnabled;
-      if (autoSwitchEnabled) {
-        elapsedMs = 0;
-        updateProgressBar();
-      }
-      syncAutoSwitchUi();
-    }
-
-    function syncAutoSwitchUi() {
-      const symbolEl = document.getElementById('auto-play-symbol');
-      const textEl = document.getElementById('auto-play-text');
-      const pillEl = document.getElementById('cycle-state-pill');
-
-      if (autoSwitchEnabled) {
-        symbolEl.textContent = '❚❚';
-        textEl.textContent = 'Auto On';
-        pillEl.textContent = '6s Timer Active';
-      } else {
-        symbolEl.textContent = '▶';
-        textEl.textContent = 'Auto Off';
-        pillEl.textContent = 'Paused (Manual)';
-      }
-    }
-
-    function updateProgressBar() {
-      const bar = document.getElementById('switch-progress-bar');
-      if (!bar) return;
-      const pct = Math.min(100, (elapsedMs / AUTO_INTERVAL_MS) * 100);
-      bar.style.width = `${pct.toFixed(1)}%`;
-    }
-
-    /**
-     * Interval loop driving the progress bar and cycling through all 4 pages on load.
-     */
-    setInterval(() => {
-      if (!autoSwitchEnabled) return;
-      elapsedMs += STEP_MS;
-      if (elapsedMs >= AUTO_INTERVAL_MS) {
-        elapsedMs = 0;
-        updateProgressBar();
-        renderPageByIndex(activeIndex + 1, false);
-      } else {
-        updateProgressBar();
-      }
-    }, STEP_MS);
-
-    function renderWorkItems() {
-      const listEl = document.getElementById('work-items-container');
-      if (!listEl) return;
-
-      listEl.innerHTML = '';
-      WORK_SOLUTIONS.forEach((item) => {
-        const article = document.createElement('article');
-        article.className = 'glass-subcard rounded-xl p-3.5 sm:rounded-2xl sm:p-4';
-
-        const imageHtml = item.imageSrc
-          ? `<img src="${escapeAttr(item.imageSrc)}" alt="${escapeAttr(item.title)}" onerror="this.style.display='none'" class="mb-3 h-28 w-full rounded-xl border border-slate-800 object-cover" />`
-          : '';
-
-        article.innerHTML = `
-          ${imageHtml}
-          <span class="inline-block rounded-md border border-cyan-400/25 bg-cyan-400/10 px-2 py-0.5 text-[10px] font-semibold text-cyan-200">
-            ${escapeHtml(item.track)}
-          </span>
-          <h3 class="mt-1.5 font-display text-sm font-bold text-white sm:text-base">${escapeHtml(item.title)}</h3>
-          <p class="mt-1 text-xs leading-relaxed text-slate-300">${escapeHtml(item.summary)}</p>
-        `;
-        listEl.appendChild(article);
-      });
-    }
-
-    function handleImageUrlInput(value) {
-      const trimmed = (value || '').trim();
-      draftImageData = trimmed;
-      draftImageLabel = trimmed;
-      syncLivePreviewCard();
-    }
-
-    function handleImageFileInput(event) {
-      const file = event.target && event.target.files && event.target.files[0];
-      if (!file) return;
-
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        if (typeof e.target.result === 'string') {
-          draftImageData = e.target.result;
-          draftImageLabel = file.name;
-          syncLivePreviewCard();
-        }
-      };
-      reader.readAsDataURL(file);
-    }
-
-    function syncLivePreviewCard() {
-      const titleVal = (document.getElementById('sol-title')?.value || '').trim();
-      const trackVal = document.getElementById('sol-track')?.value || 'Enterprise Solution Architecture';
-      const summaryVal = (document.getElementById('sol-summary')?.value || '').trim();
-
-      document.getElementById('live-preview-track').textContent = trackVal;
-      document.getElementById('live-preview-title').textContent = titleVal || 'Untitled Solution Draft';
-      document.getElementById('live-preview-summary').textContent =
-        summaryVal || 'Your live card preview updates as you type or attach an image.';
-
-      const imgEl = document.getElementById('live-preview-img');
-      const emptyEl = document.getElementById('live-preview-empty');
-
-      if (!draftImageData) {
-        imgEl.removeAttribute('src');
-        imgEl.classList.add('hidden');
-        emptyEl.classList.remove('hidden');
-        return;
-      }
-
-      imgEl.onload = () => {
-        imgEl.classList.remove('hidden');
-        emptyEl.classList.add('hidden');
-      };
-      imgEl.onerror = () => {
-        imgEl.classList.add('hidden');
-        emptyEl.classList.remove('hidden');
-        emptyEl.textContent = 'Unable to load display image';
-      };
-      imgEl.src = draftImageData;
-    }
-
-    function addStagedSolution(event) {
-      event.preventDefault();
-      const title = (document.getElementById('sol-title').value || '').trim();
-      const track = document.getElementById('sol-track').value || 'Enterprise Solution Architecture';
-      const summary = (document.getElementById('sol-summary').value || '').trim();
-      const urlVal = (document.getElementById('sol-img-url').value || '').trim();
-
-      if (!title || !summary) return;
-
-      WORK_SOLUTIONS.unshift({
-        id: `custom-${Date.now()}`,
-        track,
-        title,
-        summary,
-        imageSrc: urlVal || draftImageData || ''
-      });
-
-      renderWorkItems();
-      clearBuilderForm();
-      showToast(`Added "${title}" to Work & Solutions`);
-    }
-
-    function clearBuilderForm() {
-      const form = document.getElementById('solution-builder-form');
-      if (form) form.reset();
-      draftImageData = '';
-      draftImageLabel = '';
-      syncLivePreviewCard();
-    }
-
-    function copySolutionJson() {
-      const payload = {
-        title: (document.getElementById('sol-title')?.value || '').trim() || 'Solution Title',
-        track: document.getElementById('sol-track')?.value || 'Enterprise Solution Architecture',
-        summary: (document.getElementById('sol-summary')?.value || '').trim() || 'Solution summary',
-        image: (document.getElementById('sol-img-url')?.value || '').trim() || draftImageLabel || ''
-      };
-
-      try {
-        const ta = document.createElement('textarea');
-        ta.value = JSON.stringify(payload, null, 2);
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        showToast('Copied solution JSON');
-      } catch (err) {
-        showToast('Copy unavailable in this browser');
-      }
-    }
-
-    function downloadCvDocument() {
-      const cvSection = document.getElementById('page-cv');
-      if (!cvSection) return;
-      const htmlContent = `<!DOCTYPE html><html lang="en-IN"><head><meta charset="UTF-8"><title>Nitish Rai — CV</title><style>body{font-family:Inter,system-ui,sans-serif;max-width:780px;margin:28px auto;padding:0 18px;color:#0f172a;line-height:1.55}</style></head><body>${cvSection.innerHTML}</body></html>`;
-      const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
-      const blobUrl = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = blobUrl;
-      a.download = 'Nitish-Rai-CV.html';
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(blobUrl);
-      showToast('Downloaded Nitish-Rai-CV.html');
-    }
-
-    function showToast(message) {
-      const toast = document.getElementById('status-toast');
-      if (!toast) return;
-      toast.textContent = message;
-      toast.classList.remove('hidden');
-      clearTimeout(window.__toastTimeout);
-      window.__toastTimeout = setTimeout(() => {
-        toast.classList.add('hidden');
-      }, 2400);
-    }
-
-    function animateOverviewCounters() {
-      document.querySelectorAll('.metric-count').forEach((el) => {
-        const target = parseFloat(el.getAttribute('data-target') || '0');
-        const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
-        const suffix = el.getAttribute('data-suffix') || '';
-        const t0 = performance.now();
-        const duration = 550;
-
-        function step(now) {
-          const p = Math.min((now - t0) / duration, 1);
-          const eased = 1 - Math.pow(1 - p, 3);
-          el.textContent = `${(target * eased).toFixed(decimals)}${suffix}`;
-          if (p < 1) {
-            requestAnimationFrame(step);
+      function updateProgressBars(activeIdx, ratio) {
+        const tabs = document.querySelectorAll('.nav-tab');
+        tabs.forEach((tab, idx) => {
+          const fill = tab.querySelector('.tab-progress-fill');
+          if (!fill) return;
+          if (idx === activeIdx && autoCycleOn) {
+            fill.style.transform = 'scaleX(' + Math.min(1, Math.max(0, ratio)) + ')';
           } else {
-            el.textContent = `${target.toFixed(decimals)}${suffix}`;
+            fill.style.transform = 'scaleX(0)';
+          }
+        });
+      }
+
+      function animateKpiCounters() {
+        if (kpisAnimated) return;
+        kpisAnimated = true;
+
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const counters = document.querySelectorAll('.kpi');
+
+        counters.forEach((el) => {
+          const target = parseFloat(el.getAttribute('data-target') || '0');
+          const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+
+          if (prefersReduced) {
+            el.textContent = target.toFixed(decimals);
+            return;
+          }
+
+          const duration = 950;
+          const startTime = performance.now();
+
+          function step(now) {
+            const progress = Math.min(1, (now - startTime) / duration);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const currentVal = target * eased;
+            el.textContent = currentVal.toFixed(decimals);
+            if (progress < 1) {
+              requestAnimationFrame(step);
+            } else {
+              el.textContent = target.toFixed(decimals);
+            }
+          }
+
+          requestAnimationFrame(step);
+        });
+      }
+
+      /* Horizontal-Only Tab Centering (Never Causes Vertical Page Jump) */
+      function centerActiveTabHorizontally(activeTab) {
+        const scroller = document.getElementById('tab-scroller');
+        if (!scroller || !activeTab) return;
+        const targetScrollLeft =
+          activeTab.offsetLeft - scroller.clientWidth / 2 + activeTab.offsetWidth / 2;
+        scroller.scrollTo({
+          left: Math.max(0, targetScrollLeft),
+          behavior: 'smooth'
+        });
+      }
+
+      window.setView = function (index) {
+        if (index < 0 || index >= TOTAL_VIEWS) return;
+        currentIndex = index;
+        elapsedMs = 0;
+
+        const tabs = document.querySelectorAll('.nav-tab');
+        tabs.forEach((tab, idx) => {
+          const isActive = idx === index;
+          tab.setAttribute('data-active', isActive ? 'true' : 'false');
+          if (isActive) {
+            centerActiveTabHorizontally(tab);
+          }
+        });
+
+        for (let i = 0; i < TOTAL_VIEWS; i++) {
+          const panel = document.getElementById('view-' + i);
+          if (!panel) continue;
+          if (i === index) {
+            panel.classList.add('is-active');
+          } else {
+            panel.classList.remove('is-active');
           }
         }
-        requestAnimationFrame(step);
-      });
-    }
 
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-    }
+        updateProgressBars(currentIndex, 0);
 
-    function escapeAttr(str) {
-      return escapeHtml(str).replace(/'/g, '&#39;');
-    }
+        if (index === 0) {
+          animateKpiCounters();
+        }
+      };
 
-    function initPortfolioApp() {
-      renderWorkItems();
-      syncAutoSwitchUi();
-      renderPageByIndex(0, true);
-    }
+      window.toggleAutoCycle = function () {
+        autoCycleOn = !autoCycleOn;
+        const btns = document.querySelectorAll('.auto-cycle-btn');
+        const labels = document.querySelectorAll('.auto-status-text');
 
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initPortfolioApp);
-    } else {
-      initPortfolioApp();
-    }
+        btns.forEach((btn) => {
+          btn.setAttribute('aria-pressed', autoCycleOn ? 'true' : 'false');
+        });
+
+        labels.forEach((label) => {
+          label.textContent = autoCycleOn ? 'ON' : 'OFF';
+          label.className = autoCycleOn
+            ? 'auto-status-text ml-1 font-bold text-white'
+            : 'auto-status-text ml-1 font-bold text-muted';
+        });
+
+        if (!autoCycleOn) {
+          updateProgressBars(currentIndex, 0);
+        }
+      };
+
+      window.setStageHover = function (hovered) {
+        isHovered = Boolean(hovered);
+      };
+
+      function onTick() {
+        if (!autoCycleOn || isHovered || document.hidden) return;
+        elapsedMs += TICK_MS;
+        updateProgressBars(currentIndex, elapsedMs / CYCLE_DURATION_MS);
+
+        if (elapsedMs >= CYCLE_DURATION_MS) {
+          window.setView((currentIndex + 1) % TOTAL_VIEWS);
+        }
+      }
+
+      /* 2x Retina 2400x720 Brand Logo PNG Generator */
+      window.downloadBrandLogoPng = function () {
+        const canvas = document.createElement('canvas');
+        canvas.width = 2400;
+        canvas.height = 720;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        // Pure Black Executive Card
+        ctx.fillStyle = '#000000';
+        ctx.fillRect(0, 0, 2400, 720);
+
+        // Crisp 1px-Equivalent Outer Border
+        ctx.strokeStyle = '#222222';
+        ctx.lineWidth = 4;
+        ctx.strokeRect(2, 2, 2396, 716);
+
+        // NR Geometric Monogram Frame
+        ctx.fillStyle = '#0a0a0a';
+        ctx.fillRect(140, 140, 440, 440);
+        ctx.strokeStyle = '#333333';
+        ctx.lineWidth = 4;
+        ctx.strokeRect(140, 140, 440, 440);
+
+        // NR Vector Strokes
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.lineWidth = 20;
+        ctx.lineCap = 'square';
+        ctx.lineJoin = 'miter';
+
+        // Letter N
+        ctx.beginPath();
+        ctx.moveTo(240, 460);
+        ctx.lineTo(240, 260);
+        ctx.lineTo(350, 450);
+        ctx.lineTo(350, 260);
+        ctx.stroke();
+
+        // Letter R
+        ctx.beginPath();
+        ctx.moveTo(395, 460);
+        ctx.lineTo(395, 260);
+        ctx.lineTo(455, 260);
+        ctx.arcTo(495, 260, 495, 305, 42);
+        ctx.arcTo(495, 350, 455, 350, 42);
+        ctx.lineTo(395, 350);
+        ctx.moveTo(445, 350);
+        ctx.lineTo(495, 460);
+        ctx.stroke();
+
+        // Wordmark: NITISH RAI
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '700 132px Inter, -apple-system, BlinkMacSystemFont, sans-serif';
+        ctx.fillText('NITISH RAI', 670, 320);
+
+        // Subtitle: STRATEGIC PARTNERSHIPS & GTM
+        ctx.fillStyle = '#A1A1AA';
+        ctx.font = '600 40px "JetBrains Mono", monospace';
+        ctx.fillText('STRATEGIC PARTNERSHIPS & GTM', 674, 405);
+
+        // URL: nitishrai.pages.dev
+        ctx.fillStyle = '#71717A';
+        ctx.font = '500 34px "JetBrains Mono", monospace';
+        ctx.fillText('nitishrai.pages.dev', 674, 480);
+
+        const link = document.createElement('a');
+        link.download = 'nitish-rai-logo.png';
+        link.href = canvas.toDataURL('image/png');
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      };
+
+      function init() {
+        window.setView(0);
+        if (!timerId) {
+          timerId = setInterval(onTick, TICK_MS);
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
   </script>
 </body>
 </html>
